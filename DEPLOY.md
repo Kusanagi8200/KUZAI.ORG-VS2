@@ -64,30 +64,56 @@ GitHub is the source of truth for production.
 
 The production server should not be used as the normal place to create commits. Validated changes are committed to the GitHub repository first, then the server is synchronized from `origin/main`.
 
-From the production server -->
+### Step 1 - Pre-deployment verification
+
+Execution target --> `VPS KUZAI.ORG / ov-19d492`
+
+This command is read-only. It checks that the repository has no tracked or untracked modifications before any synchronization. Do not proceed if the command exits with a nonzero status.
 
 ```bash
-cd /var/www/kuzai.org
-git fetch origin
-git status --short
-git pull --ff-only origin main
+cd /var/www/kuzai.org || exit 1
+printf '##### SECTION RESULTS FOR ASSISTANT ######\n'
+git status --short --branch
+if [ -n "$(git status --porcelain)" ]; then
+  printf 'STOP: local changes detected; inspect them before deployment.\n'
+  false
+else
+  printf 'PASS: working tree clean.\n'
+fi
 ```
 
-After synchronization -->
+If local changes exist, stop and inspect them before any reset, checkout or pull. Never discard local modifications automatically.
+
+### Step 2 - Synchronize after Step 1 passes
+
+Execution target --> `VPS KUZAI.ORG / ov-19d492`
 
 ```bash
-git rev-parse --short HEAD
-git rev-parse --short origin/main
-git status --short
+cd /var/www/kuzai.org || exit 1
+git fetch origin && git merge-base --is-ancestor HEAD origin/main && git pull --ff-only origin main
+```
+
+If the command fails, stop. In particular, do not force a pull, reset or overwrite production files. An `origin/main` that is not descended from the local `HEAD` requires investigation.
+
+### Step 3 - Post-deployment verification
+
+Execution target --> `VPS KUZAI.ORG / ov-19d492`
+
+```bash
+cd /var/www/kuzai.org || exit 1
+printf '##### SECTION RESULTS FOR ASSISTANT ######\n'
+git rev-parse HEAD
+git rev-parse origin/main
+git status --short --branch
 ```
 
 Expected state -->
 
 - local `HEAD` equals `origin/main`
-- `git status --short` is empty
+- working tree is clean
 - no implicit merge commit is created.
 
-If the working tree contains local changes, inspect them before any reset, checkout or pull.
+A clean Git state confirms source synchronization, not runtime health. Validate the public HTTP endpoints separately using the checks documented below.
 
 ## PUBLIC APPLICATION DEMO
 
