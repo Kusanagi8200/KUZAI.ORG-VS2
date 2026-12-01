@@ -242,7 +242,7 @@ Check HTTPS headers -->
 curl -I https://kuzai.org/
 ```
 
-Check that Git metadata is blocked -->
+Check that Git metadata is not publicly accessible -->
 
 ```bash
 curl -I https://kuzai.org/.git/config
@@ -251,8 +251,10 @@ curl -I https://kuzai.org/.git/config
 Expected result -->
 
 ```text
-403 Forbidden
+403 Forbidden or 404 Not Found
 ```
+
+A `403` or `404` indicates that this URL does not expose the Git configuration. A `200` requires investigation. This HEAD request does not replace a full review of Apache routing and file exposure.
 
 Check that the private application configuration is not public -->
 
