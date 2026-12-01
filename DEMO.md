@@ -18,6 +18,12 @@ The private application is maintained in -->
 https://github.com/Kusanagi8200/KUZAI-CHAT
 ```
 
+## RELEASE IDENTIFICATION
+
+Public demo release --> `1.0.0-beta.1 · DEMO`
+
+The demo is distributed with KUZAI.ORG and follows that website's pre-release version, independently from KUZAI-CHAT. Its header displays `BETA 1.0.0 - PUBLIC APPLICATION DEMO`. This is a frontend-only demonstration and does not imply that private inference or Git operations are available publicly.
+
 ## DESIGN PRINCIPLE
 
 The demo must reproduce the structure and visual language of the real KUZAI interface while keeping execution boundaries explicit.

@@ -18,7 +18,7 @@ return [
         ],
         [
             'label' => 'STATUS',
-            'value' => 'BETA-0.03.2026',
+            'value' => '1.0.0-beta.1',
         ],
         [
             'label' => 'DEPLOYMENT',

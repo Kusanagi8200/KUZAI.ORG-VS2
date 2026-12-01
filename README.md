@@ -10,6 +10,13 @@
  <img alt="KUZAI AI project illustration" src="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/KUZAI-LLM3.png">
 </picture> 
 
+## **`RELEASE VERSION`**
+
+- **Current pre-release -->** `1.0.0-beta.1`
+- **Header label -->** `A KUZ NETWORK SOLUTION - BETA 1.0.0`
+- **Public application demo -->** `1.0.0-beta.1 · DEMO` (shares the site release, but remains frontend-only)
+- **Version policy -->** KUZAI.ORG and KUZAI-CHAT each track independent release sequences. The `1.0.0` stable version is reserved until functional, security and deployment validation. Calendar year is not part of the software version.
+
 ## **`LIVE LINKS`**
 
 - **Website -->** https://kuzai.org/

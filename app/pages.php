@@ -9,7 +9,7 @@ $oauthPrivacy = require __DIR__ . '/oauth-privacy.php';
 return [
     'home' => [
         'title' => 'KUZAI - THE LOCAL AI',
-        'meta_description' => 'KUZAI - THE LOCAL AI - BETA-0.03.2026 - A KUZ NETWORK SOLUTION',
+        'meta_description' => 'KUZAI - THE LOCAL AI - BETA 1.0.0 - A KUZ NETWORK SOLUTION',
     ],
 
     'kuz-network' => [
