@@ -191,6 +191,10 @@ Any intentional browser-state behavior must be reviewed explicitly.
 
 ## APACHE CONFIGURATION
 
+Execution target for all commands in this section --> `VPS KUZAI.ORG / ov-19d492`.
+
+The `systemctl reload apache2` command changes the running service configuration. Run `apache2ctl configtest` first and proceed with the reload only if it succeeds. Commands in this section must not be executed in Termux.
+
 HTTP vhost -->
 
 ```text
