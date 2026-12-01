@@ -240,6 +240,10 @@ apache2ctl -S
 
 ## LETSENCRYPT
 
+Execution target for all Certbot commands in this section --> `VPS KUZAI.ORG / ov-19d492` (not Termux).
+
+`certbot renew --dry-run` tests renewal behavior. Run `certbot renew` only when an actual renewal attempt is required, after reviewing the certificate status and test outcome. Do not treat this documentation as evidence of an expiring certificate or a failed automated renewal.
+
 Certificate path -->
 
 ```text
