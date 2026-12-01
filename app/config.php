@@ -5,7 +5,9 @@ declare(strict_types=1);
 return [
     'site' => [
         'name' => 'KUZAI - THE LOCAL AI',
-        'short_name' => 'KUZAI - BETA-0.03.2026',
+        'short_name' => 'KUZAI - BETA 1.0.0',
+        'version' => '1.0.0-beta.1',
+        'display_version' => 'BETA 1.0.0',
         'brand' => 'THE KUZ NETWORK',
         'tagline' => 'A KUZ NETWORK SOLUTION',
         'domain' => 'https://kuzai.org',
