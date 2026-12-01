@@ -12,15 +12,15 @@
 
 ## **`LIVE LINKS`**
 
-- **Website -->** https -->//kuzai.org/
-- **Public application demo -->** https -->//kuzai.org/demo/
-- **Application demo presentation page -->** https -->//kuzai.org/index.php?page=application-demo
-- **Mini-Kuzai project page -->** https -->//kuzai.org/index.php?page=mini-kuzai
-- **Mini-Kuzai YouTube OAuth privacy policy -->** https -->//kuzai.org/index.php?page=oauth-privacy
-- **KUZAI AI application repository -->** https -->//github.com/Kusanagi8200/KUZAI-CHAT
-- **Mini-Kuzai repository -->** https -->//github.com/Kusanagi8200/Mini-Kuzai
-- **Mini-Kuzai YouTube repository -->** https -->//github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE
-- **KUZ-DIN repository -->** https -->//github.com/Kusanagi8200/KUZ-DIN
+- **Website -->** https://kuzai.org/
+- **Public application demo -->** https://kuzai.org/demo/
+- **Application demo presentation page -->** https://kuzai.org/index.php?page=application-demo
+- **Mini-Kuzai project page -->** https://kuzai.org/index.php?page=mini-kuzai
+- **Mini-Kuzai YouTube OAuth privacy policy -->** https://kuzai.org/index.php?page=oauth-privacy
+- **KUZAI AI application repository -->** https://github.com/Kusanagi8200/KUZAI-CHAT
+- **Mini-Kuzai repository -->** https://github.com/Kusanagi8200/Mini-Kuzai
+- **Mini-Kuzai YouTube repository -->** https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE
+- **KUZ-DIN repository -->** https://github.com/Kusanagi8200/KUZ-DIN
 
 ## **`KUZAI PROJECT`**
 
@@ -50,7 +50,7 @@ Current application integrations include -->
 
 A public frontend demonstration of the KUZAI interface is available at -->
 
-### **https -->//kuzai.org/demo/**
+### **https://kuzai.org/demo/**
 
 The demo is deliberately separated from the private local AI runtime.
 
@@ -115,7 +115,7 @@ The repository is used to -->
 
 The private/local KUZAI AI application is maintained separately in -->
 
-**https -->//github.com/Kusanagi8200/KUZAI-CHAT**
+**https://github.com/Kusanagi8200/KUZAI-CHAT**
 
 
 ## **`MINI-KUZAI CURRENT PUBLIC STATE`**
@@ -150,9 +150,9 @@ The website presents only verified project state. V83 is a read-only numerical c
 
 Companion repositories -->
 
-- Mini-Kuzai --> https -->//github.com/Kusanagi8200/Mini-Kuzai
-- Mini-Kuzai YouTube --> https -->//github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE
-- KUZ-DIN --> https -->//github.com/Kusanagi8200/KUZ-DIN
+- Mini-Kuzai --> https://github.com/Kusanagi8200/Mini-Kuzai
+- Mini-Kuzai YouTube --> https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE
+- KUZ-DIN --> https://github.com/Kusanagi8200/KUZ-DIN
 
 ## **`MINI-KUZAI YOUTUBE OAUTH SUPPORT`**
 
