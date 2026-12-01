@@ -32,6 +32,7 @@ $page = $pages[$currentPage];
 
 $siteName = (string) $config['site']['name'];
 $shortName = (string) $config['site']['short_name'];
+$displayVersion = h((string) $config['site']['display_version']);
 $siteBrand = (string) $config['site']['brand'];
 $siteTagline = (string) $config['site']['tagline'];
 $siteDomain = (string) $config['site']['domain'];
@@ -83,7 +84,7 @@ $visitCountDisplay = $visitCount !== null
 
             <div class="header-title-block" aria-label="Project title">
                 <h1 class="header-title-block__title">KUZAI - THE LOCAL AI</h1>
-                <p class="header-title-block__meta">A KUZ NETWORK SOLUTION - BETA 1.0.0</p>
+                <p class="header-title-block__meta">A KUZ NETWORK SOLUTION - <?= $displayVersion ?></p>
             </div>
 
             <div class="site-header__right-spacer" aria-hidden="true"></div>
@@ -732,7 +733,7 @@ $visitCountDisplay = $visitCount !== null
 
                     <span class="menu-brand__copy">
                         <span class="menu-brand__title">KUZAI</span>
-                        <span class="menu-brand__main">A KUZ NETWORK SOLUTION - BETA 1.0.0</span>
+                        <span class="menu-brand__main">A KUZ NETWORK SOLUTION - <?= $displayVersion ?></span>
                         <span class="menu-brand__sub">/ OFFICIAL PROJECT WEBSITE /</span>
                     </span>
                 </a>
