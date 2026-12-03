@@ -1,0 +1,24 @@
+name: PHP syntax validation
+
+on:
+  push:
+    branches:
+      - feature/kuzcoin-project-page-20261203
+  pull_request:
+    paths:
+      - 'app/*.php'
+      - 'public/index.php'
+
+jobs:
+  php-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: PHP version
+        run: php -v
+      - name: Syntax check
+        run: |
+          php -l app/kuzcoin.php
+          php -l app/pages.php
+          php -l public/index.php

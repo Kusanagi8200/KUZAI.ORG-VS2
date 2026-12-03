@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 $whitePaper = require __DIR__ . '/whitepaper.php';
 $miniKuzai = require __DIR__ . '/mini-kuzai.php';
+$kuzCoin = require __DIR__ . '/kuzcoin.php';
 $oauthPrivacy = require __DIR__ . '/oauth-privacy.php';
 
 return [
@@ -27,6 +28,15 @@ return [
         'whitepaper' => $miniKuzai,
         'link' => 'https://github.com/Kusanagi8200/Mini-Kuzai',
         'link_label' => 'OPEN MINI-KUZAI ON GITHUB',
+    ],
+
+    'kuzcoin' => [
+        'title' => 'KUZCOIN / KUZAI COIN',
+        'kicker' => '',
+        'meta_description' => 'KUZCOIN: open-source ERC-20 test token project on Base Sepolia. Specifications, development status, security and roadmap.',
+        'whitepaper' => $kuzCoin,
+        'link' => 'https://github.com/Kusanagi8200/KUZCOIN',
+        'link_label' => 'OPEN KUZCOIN PROJECT ON GITHUB',
     ],
 
     'oauth-privacy' => [

@@ -22,6 +22,8 @@
 - **Website -->** https://kuzai.org/
 - **Public application demo -->** https://kuzai.org/demo/
 - **Application demo presentation page -->** https://kuzai.org/index.php?page=application-demo
+- **KUZCOIN project page -->** https://kuzai.org/index.php?page=kuzcoin (available after site deployment)
+- **KUZCOIN source repository -->** https://github.com/Kusanagi8200/KUZCOIN
 - **Mini-Kuzai project page -->** https://kuzai.org/index.php?page=mini-kuzai
 - **Mini-Kuzai YouTube OAuth privacy policy -->** https://kuzai.org/index.php?page=oauth-privacy
 - **KUZAI AI application repository -->** https://github.com/Kusanagi8200/KUZAI-CHAT
@@ -124,6 +126,21 @@ The private/local KUZAI AI application is maintained separately in -->
 
 **https://github.com/Kusanagi8200/KUZAI-CHAT**
 
+
+## **`KUZCOIN / TEST TOKEN PROJECT`**
+
+The KUZCOIN page documents an open-source ERC-20 test-token laboratory on **Base Sepolia**. The primary navigation includes a dedicated **KUZCOIN / KUZAI COIN** entry immediately after **KUZAI / APP DEMO**, with the same destination available in the overlay menu.
+
+The documented project specification includes -->
+
+- token --> KUZAI Coin (`KUZ`), 18 decimals, planned fixed supply of 10,000,000 KUZ
+- network --> Base Sepolia testnet, chain ID 84532; fees paid in test ETH
+- development workstation --> FHC2, Foundry, Solidity and OpenZeppelin
+- source-of-truth --> [KUZCOIN](https://github.com/Kusanagi8200/KUZCOIN) and its [roadmap](https://github.com/Kusanagi8200/KUZCOIN/blob/main/docs/ROADMAP.md)
+- status as documented on 2026-12-02 --> initial source and documentation published; local build/tests not verified; no contract deployment or tokens distributed
+- later milestones --> wallets, simulation, deployment, on-chain verification, two-wallet tests, free manual distribution, and optional reviewed web integration.
+
+This site page is **informational only**. No wallet secrets, transaction signing, token claim forms or distribution backend are exposed. Its public status must be updated only against newly verified KUZCOIN evidence.
 
 ## **`MINI-KUZAI CURRENT PUBLIC STATE`**
 
