@@ -69,7 +69,7 @@ $visitCountDisplay = $visitCount !== null
     <meta name="theme-color" content="#000000">
     <link rel="stylesheet" href="assets/css/style.css?v=148">
 </head>
-<body class="page-<?= h($currentPage) ?><?= in_array($currentPage, ['application-demo', 'mini-kuzai'], true) ? ' page-kuz-network' : '' ?>">
+<body class="page-<?= h($currentPage) ?><?= in_array($currentPage, ['application-demo', 'mini-kuzai', 'kuzcoin'], true) ? ' page-kuz-network' : '' ?>">
     <div class="site-shell">
         <header class="site-header" aria-label="Main header">
             <a class="brand-mark" href="<?= h(pageUrl('home')) ?>" aria-label="Back to home">
@@ -135,6 +135,10 @@ $visitCountDisplay = $visitCount !== null
 
                             <a class="home-nav__item home-nav__item--direct" href="<?= h(pageUrl('application-demo')) ?>">
                                 <span>KUZAI / APP DEMO</span>
+                            </a>
+
+                            <a class="home-nav__item home-nav__item--direct" href="<?= h(pageUrl('kuzcoin')) ?>">
+                                <span>KUZCOIN / KUZAI COIN</span>
                             </a>
 
                             <div class="home-nav__group home-nav__group--capabilities">
@@ -750,6 +754,10 @@ $visitCountDisplay = $visitCount !== null
 
                 <a class="modal-nav__item" href="<?= h(pageUrl('application-demo')) ?>">
                     APPLICATION DEMO
+                </a>
+
+                <a class="modal-nav__item" href="<?= h(pageUrl('kuzcoin')) ?>">
+                    KUZCOIN / KUZAI COIN
                 </a>
 
                 <a class="modal-nav__item" href="<?= h(pageUrl('mini-kuzai')) ?>">
