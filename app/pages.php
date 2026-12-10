@@ -31,7 +31,7 @@ return [
     ],
 
     'kuzcoin' => [
-        'title' => 'KUZCOIN / KUZAI COIN',
+        'title' => 'KUZCOIN / CRYPTO-LAB',
         'kicker' => '',
         'meta_description' => 'KUZCOIN: open-source ERC-20 test token project on Base Sepolia. Specifications, development status, security and roadmap.',
         'whitepaper' => $kuzCoin,
