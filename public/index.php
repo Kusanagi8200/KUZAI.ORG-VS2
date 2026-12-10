@@ -138,7 +138,7 @@ $visitCountDisplay = $visitCount !== null
                             </a>
 
                             <a class="home-nav__item home-nav__item--direct" href="<?= h(pageUrl('kuzcoin')) ?>">
-                                <span>KUZCOIN / KUZAI COIN</span>
+                                <span>KUZCOIN / CRYPTO-LAB</span>
                             </a>
 
                             <div class="home-nav__group home-nav__group--capabilities">
@@ -757,7 +757,7 @@ $visitCountDisplay = $visitCount !== null
                 </a>
 
                 <a class="modal-nav__item" href="<?= h(pageUrl('kuzcoin')) ?>">
-                    KUZCOIN / KUZAI COIN
+                    KUZCOIN / CRYPTO-LAB
                 </a>
 
                 <a class="modal-nav__item" href="<?= h(pageUrl('mini-kuzai')) ?>">
