@@ -75,7 +75,10 @@ $seoGraph = [
         '@id' => $developerId,
         'name' => 'Kusanagi8200',
         'url' => 'https://github.com/Kusanagi8200',
-        'sameAs' => ['https://github.com/Kusanagi8200'],
+        'sameAs' => [
+            'https://github.com/Kusanagi8200',
+            'https://www.linkedin.com/in/nathanael-d-851075341/',
+        ],
     ],
     [
         '@type' => 'WebPage',
