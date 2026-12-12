@@ -22,8 +22,9 @@ function pageUrl(string $page): string
 }
 
 $currentPage = isset($_GET['page']) ? (string) $_GET['page'] : 'home';
+$isNotFound = !array_key_exists($currentPage, $pages);
 
-if (!array_key_exists($currentPage, $pages)) {
+if ($isNotFound) {
     http_response_code(404);
     $currentPage = 'home';
 }
@@ -39,16 +40,73 @@ $siteDomain = (string) $config['site']['domain'];
 $publicIp = (string) $config['site']['public_ip'];
 $environment = (string) $config['site']['environment'];
 
-$pageTitle = $currentPage === 'home'
+$pageTitle = (string) ($page['seo_title'] ?? ($currentPage === 'home'
     ? 'KUZAI - THE LOCAL AI'
-    : (string) $page['title'] . ' - ' . $siteName;
+    : (string) $page['title'] . ' - ' . $siteName));
 
-$metaDescription = $page['meta_description']
-    ?? 'KUZAI - THE LOCAL AI - BETA 1.0.0 - A KUZ NETWORK SOLUTION';
+$metaDescription = (string) ($page['meta_description']
+    ?? 'KUZAI AI - a self-hosted local artificial intelligence project by Kusanagi8200.');
+
+$baseUrl = rtrim($siteDomain, '/');
+$canonicalUrl = $currentPage === 'home'
+    ? $baseUrl . '/'
+    : $baseUrl . '/index.php?page=' . rawurlencode($currentPage);
 
 $githubUrl = (string) $config['repository']['url'];
 $githubLabel = (string) $config['repository']['label'];
 $socialLinks = is_array($config['social_links']) ? $config['social_links'] : [];
+
+$websiteId = $baseUrl . '/#website';
+$developerId = $baseUrl . '/#developer';
+$softwareId = $baseUrl . '/#software';
+
+$seoGraph = [
+    [
+        '@type' => 'WebSite',
+        '@id' => $websiteId,
+        'url' => $baseUrl . '/',
+        'name' => 'KUZAI AI',
+        'description' => 'Official website of KUZAI AI, a self-hosted local AI project developed by Kusanagi8200 within THE KUZ NETWORK.',
+        'inLanguage' => (string) $config['site']['language'],
+        'creator' => ['@id' => $developerId],
+    ],
+    [
+        '@type' => 'Person',
+        '@id' => $developerId,
+        'name' => 'Kusanagi8200',
+        'url' => 'https://github.com/Kusanagi8200',
+        'sameAs' => ['https://github.com/Kusanagi8200'],
+    ],
+    [
+        '@type' => 'WebPage',
+        '@id' => $canonicalUrl . '#webpage',
+        'url' => $canonicalUrl,
+        'name' => $pageTitle,
+        'description' => $metaDescription,
+        'inLanguage' => (string) $config['site']['language'],
+        'isPartOf' => ['@id' => $websiteId],
+        'author' => ['@id' => $developerId],
+    ],
+];
+
+if ($currentPage === 'home') {
+    $seoGraph[2]['about'] = ['@id' => $softwareId];
+    $seoGraph[] = [
+        '@type' => 'SoftwareSourceCode',
+        '@id' => $softwareId,
+        'name' => 'KUZAI AI',
+        'url' => $baseUrl . '/',
+        'description' => 'A self-hosted local artificial intelligence control layer with local inference, file analysis, web search, TTS, and Git-RAG.',
+        'codeRepository' => 'https://github.com/Kusanagi8200/KUZAI-CHAT',
+        'creator' => ['@id' => $developerId],
+    ];
+}
+
+$seoJsonLd = json_encode(
+    ['@context' => 'https://schema.org', '@graph' => $seoGraph],
+    JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES
+        | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT
+);
 
 $visitCount = incrementVisitCounter(
     __DIR__ . '/../var/visits.sqlite'
@@ -67,6 +125,22 @@ $visitCountDisplay = $visitCount !== null
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="application-name" content="<?= h($siteName) ?>">
     <meta name="theme-color" content="#000000">
+    <?php if ($isNotFound): ?>
+    <meta name="robots" content="noindex,follow">
+    <?php else: ?>
+    <link rel="canonical" href="<?= h($canonicalUrl) ?>">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="KUZAI AI">
+    <meta property="og:title" content="<?= h($pageTitle) ?>">
+    <meta property="og:description" content="<?= h($metaDescription) ?>">
+    <meta property="og:url" content="<?= h($canonicalUrl) ?>">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="<?= h($pageTitle) ?>">
+    <meta name="twitter:description" content="<?= h($metaDescription) ?>">
+    <?php if ($seoJsonLd !== false): ?>
+    <script type="application/ld+json"><?= $seoJsonLd ?></script>
+    <?php endif; ?>
+    <?php endif; ?>
     <link rel="stylesheet" href="assets/css/style.css?v=148">
 </head>
 <body class="page-<?= h($currentPage) ?><?= in_array($currentPage, ['application-demo', 'mini-kuzai', 'kuzcoin'], true) ? ' page-kuz-network' : '' ?>">
@@ -120,7 +194,7 @@ $visitCountDisplay = $visitCount !== null
                             </p>
 
                             <p class="hero__evolution-line">
-                                A MODULAR FOUNDATION FOR PRIVATE, INDEPENDENT, AND LOCALLY OPERATED AI INFRASTRUCTURE
+                                DEVELOPED BY KUSANAGI8200 WITHIN THE KUZ NETWORK / OFFICIAL WEBSITE: HTTPS://KUZAI.ORG
                             </p>
                         </section>
 
