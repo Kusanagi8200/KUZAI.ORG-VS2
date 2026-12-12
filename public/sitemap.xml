@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://kuzai.org/</loc>
+  </url>
+  <url>
+    <loc>https://kuzai.org/index.php?page=kuz-network</loc>
+  </url>
+  <url>
+    <loc>https://kuzai.org/index.php?page=mini-kuzai</loc>
+  </url>
+  <url>
+    <loc>https://kuzai.org/index.php?page=kuzcoin</loc>
+  </url>
+  <url>
+    <loc>https://kuzai.org/index.php?page=oauth-privacy</loc>
+  </url>
+  <url>
+    <loc>https://kuzai.org/index.php?page=application-demo</loc>
+  </url>
+  <url>
+    <loc>https://kuzai.org/demo/</loc>
+  </url>
+</urlset>
