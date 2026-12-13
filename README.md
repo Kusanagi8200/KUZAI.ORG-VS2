@@ -144,12 +144,12 @@ This site page is **informational only**. No wallet secrets, transaction signing
 
 ## **`MINI-KUZAI CURRENT PUBLIC STATE`**
 
-The public Mini-Kuzai page is synchronized with the verified project checkpoint of **2026-11-14**.
+The public Mini-Kuzai page reflects the verified scientific and publication checkpoint of **2026-12-13**. Deployment of the updated repository to the public website is a separate operator action.
 
 Current state -->
 
 - scientific phase --> Phase 03
-- latest verified scientific step --> **V83 CLOSED**
+- latest verified scientific step --> **V84 CLOSED**
 - training lineage --> **V62 run resumed and closed under V81**
 - final optimizer steps --> **136**
 - final exposure tokens --> **1,181,302**
@@ -158,6 +158,10 @@ Current state -->
 - V83 refitted-coordinate prediction/sign changes --> **34 / 34**
 - V83 PC1 absolute alignment old/refit --> **96.45%**
 - V83 residual-profile absolute alignment old/refit --> **86.58%**
+- V84 matched OLD/REFIT changes --> **38 / 34**
+- V84 common / OLD-only / REFIT-only / neither --> **6 / 32 / 28 / 9,104** across 9,170 lexical positions
+- V84 Jaccard overlap --> **9.09%**
+- V84 repeatability and checkpoint SHA-256 integrity --> **PASS**
 - new training --> **not authorized**
 - BLIND access --> **closed**
 - V83 GitHub FINAL --> Discussion #15
@@ -165,12 +169,17 @@ Current state -->
 - V83 LinkedIn native video --> **PUBLISHED / urn:li:ugcPost:7527431180539867136**
 - V83 cross-channel media receipt --> committed
 - V83 automatic closure GOGIT --> **PASS**
+- V84 GitHub FINAL --> [Discussion #22](https://github.com/Kusanagi8200/Mini-Kuzai/discussions/22#discussioncomment-20366053)
+- V84 YouTube FINAL Short --> [PUBLIC / 6480xCb1-9E](https://www.youtube.com/shorts/6480xCb1-9E)
+- V84 LinkedIn native video --> **PUBLISHED / urn:li:ugcPost:7537892533402550273**
+- V84 [cross-channel media receipt](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE/blob/main/automation/publication-receipts/V84-final.json) --> committed
+- V84 [automatic closure GOGIT](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE/blob/main/reports/assistant-results/history/V84-FINAL-DEV-FLOW-AUTO-VERIFY-001.json) --> **PASS**
 - canonical narration window --> **5 s to 55 s**
 - publication sinks validated --> GitHub + LinkedIn native video + YouTube public
 - V83+ FINAL publication --> bounded reconciliation + automatic closure GOGIT
-- next scientific step --> **V84 not started / START-DEV-FLOW required**
+- next scientific step --> **V85 not started / START-DEV-FLOW required**
 
-The website presents only verified project state. V83 is a read-only numerical control and does not authorize any further optimizer step, BLIND access or semantic claim.
+The website presents verified project state. V84 is a read-only matched-position numerical control on the frozen final V81 checkpoint. Low overlap indicates coordinate-dependent sensitivity, not reasoning or semantic competence. No further optimizer step or BLIND access is authorized.
 
 Companion repositories -->
 
