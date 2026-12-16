@@ -6,9 +6,9 @@ return [
     'intro' => 'KUZCOIN IS AN OPEN-SOURCE LABORATORY PROJECT FOR CREATING, TESTING AND TRANSFERRING AN ERC-20 TOKEN ON BASE SEPOLIA. THE OBJECTIVE IS TO LEARN HOW SMART CONTRACTS, EVM WALLETS, TRANSACTIONS AND FREE TOKEN DISTRIBUTION WORK. THIS IS A TESTNET EXPERIMENT, NOT A FINANCIAL PRODUCT.',
 
     'meta' => [
-        ['label' => 'PROJECT STATUS / 2026-12-16', 'value' => 'STEP-04 SIMULATION PASS / DEPLOYMENT NOT PERFORMED'],
+        ['label' => 'PROJECT STATUS / 2026-12-16', 'value' => 'STEP-05 DEPLOYMENT CONFIRMED / STEP-06 VERIFICATION ACTIVE'],
         ['label' => 'TOKEN', 'value' => 'KUZAI COIN / KUZ / ERC-20'],
-        ['label' => 'PLANNED SUPPLY', 'value' => '10,000,000 KUZ / 18 DECIMALS'],
+        ['label' => 'DESIGN SUPPLY', 'value' => '10,000,000 KUZ / 18 DECIMALS'],
         ['label' => 'NETWORK', 'value' => 'BASE SEPOLIA TESTNET / CHAIN ID 84532'],
     ],
 
@@ -41,8 +41,8 @@ return [
             'title' => '3. DEVELOPMENT AND NETWORK ARCHITECTURE',
             'paragraphs' => [
                 'FHC2 is the operational Linux development server. Foundry (forge and cast) is used for local builds, tests, deployment simulation and approved transactions.',
-                'When deployed, the contract and token balances will live on Base Sepolia. Wallet-to-wallet transfers do not require a self-hosted blockchain node or an always-on KUZAI.ORG VPS.',
-                'Two dedicated encrypted wallets have been created and verified on FHC2. The funded deployer will pay the deployment fee after explicit approval; the treasury will receive the initial KUZ supply. Participant wallets are planned. Signing keys remain outside the public website.',
+                'The contract is deployed on Base Sepolia. Token balances and transfers are recorded on that network. Wallet-to-wallet transfers do not require a self-hosted blockchain node or an always-on KUZAI.ORG VPS.',
+                'Two dedicated encrypted wallets have been created and verified on FHC2. The deployer has completed the authorized deployment. The treasury allocation is pending independent STEP-06 verification. Participant wallets are planned. Signing keys remain outside the public website.',
             ],
             'items' => [
                 'Development and simulation: FHC2 / Linux / Foundry / Python.',
@@ -58,15 +58,17 @@ return [
             'title' => '4. VERIFIED PROJECT STATUS / 2026-12-16',
             'paragraphs' => [
                 'The Solidity contract builds successfully and the local contract tests pass. Base Sepolia RPC connectivity, dedicated encrypted wallets, backup integrity and test ETH funding have been verified. Forge deployment simulation passed without broadcasting.',
-                'Four of eight operational steps have passed technical validation. STEP-01 through STEP-03 are closed; STEP-04 FINAL publication and STEP-05 START remain pending. No contract address or distributed KUZ exists yet.',
+                'Five of eight operational steps are closed (62.5%). STEP-06 contract verification is active. The deployment receipt confirms a successful transaction and runtime bytecode on Base Sepolia.',
             ],
             'features' => [
                 ['title' => 'PHASE 0', 'text' => 'Repository, contract source and initial documentation published.'],
                 ['title' => 'BUILD AND NETWORK', 'text' => 'Foundry build, contract tests and Base Sepolia chain ID 84532 verified.'],
                 ['title' => 'WALLETS AND FUNDING', 'text' => 'Two encrypted wallets, verified SHA-256 backups and 0.0001 test ETH in the deployer at the simulation checkpoint.'],
                 ['title' => 'SIMULATION', 'text' => 'PASS. Estimated cost 0.000007915061 test ETH; twice the estimate is covered. Actual fees may change.'],
-                ['title' => 'DEV-FLOW AND GOGIT', 'text' => 'Versioned evidence, GitHub Actions checks, verified Discussion receipts and reviewed automatic FINAL-to-START transitions through STEP-05.'],
-                ['title' => 'DEPLOYMENT', 'text' => 'Not performed or verified. No KUZ contract address available.'],
+                ['title' => 'DEV-FLOW AND GOGIT', 'text' => 'Versioned evidence, GitHub Actions checks, verified Discussion receipts and reviewed automatic FINAL-to-START transitions through STEP-06.'],
+                ['title' => 'DEPLOYMENT', 'text' => 'Confirmed on Base Sepolia. Contract: 0x1Ef45ceBD38765bc37933eBd9DDC150577dBaa6a.'],
+                ['title' => 'DEPLOYMENT TRANSACTION', 'text' => '0x49806f3e2d257fa86543850097697805b9ccbb2b0868efaa890acbff6912b29a'],
+                ['title' => 'EXPLORER', 'text' => 'https://sepolia.basescan.org/address/0x1Ef45ceBD38765bc37933eBd9DDC150577dBaa6a'],
                 ['title' => 'DISTRIBUTION', 'text' => 'Not started. No KUZ allocated to participants.'],
             ],
         ],
@@ -80,9 +82,9 @@ return [
                 'PHASE 0 / DONE: publish source code and project documentation.',
                 'PHASE 1 / DONE: Foundry installed, build and Solidity tests verified.',
                 'PHASE 2 / DONE: Base Sepolia RPC, separate encrypted wallets, verified backups and sufficient deployer test ETH.',
-                'PHASE 3 / PASS: deployment simulation completed without broadcast; operational STEP-04 FINAL pending.',
-                'PHASE 4 / PENDING: deploy to Base Sepolia only after explicit approval.',
-                'PHASE 5 / PENDING: independently verify contract address, supply and treasury balance.',
+                'PHASE 3 / DONE: deployment simulation completed and STEP-04 closed.',
+                'PHASE 4 / DONE: authorized Base Sepolia deployment confirmed; STEP-05 closed.',
+                'PHASE 5 / ACTIVE: independently verify contract address, supply and treasury balance.',
                 'PHASE 6 / PENDING: verify transfers between two independent wallets.',
                 'PHASE 7 / PENDING: start auditable, free manual token distribution.',
                 'PHASE 8 / OPTIONAL: assess a future KUZAI.ORG integration after a security review.',
@@ -113,12 +115,12 @@ return [
             'title' => '8. DOCUMENTATION AND NEXT UPDATE',
             'paragraphs' => [
                 'This page reflects verified KUZCOIN evidence as of December 16, 2026. The GitHub repository is the canonical source for the contract, tests, installation guide, architecture, distribution plan, security requirements and roadmap.',
-                'The next milestone is a separately authorized Base Sepolia deployment. Subsequent updates will reference verified deployment and transfer transactions instead of forecasts.',
+                'The next milestone is independent contract verification, including token metadata, supply, treasury balance and runtime bytecode. Explorer source verification is not yet confirmed.',
             ],
             'items' => [
                 'Source repository: github.com/Kusanagi8200/KUZCOIN.',
                 'Technical guides: docs/INSTALLATION.md, docs/ARCHITECTURE.md and docs/SECURITY.md.',
-                'Milestones: docs/ROADMAP.md and docs/DECISIONS.md. Public evidence: reports/assistant-results/step04-simulation-001.json. Development log: GitHub Discussions and docs/DEV-FLOW.md.',
+                'Milestones: docs/ROADMAP.md and docs/DECISIONS.md. Public evidence: reports/assistant-results/step05-deployment-001.json. Development log: GitHub Discussions and docs/DEV-FLOW.md.',
                 'Distribution procedure: docs/DISTRIBUTION.md.',
             ],
         ],
