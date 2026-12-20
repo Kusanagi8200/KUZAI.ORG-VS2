@@ -144,7 +144,7 @@ This site page is **informational only**. No wallet secrets, transaction signing
 
 ## **`MINI-KUZAI CURRENT PUBLIC STATE`**
 
-The public Mini-Kuzai page reflects the verified scientific and publication checkpoint of **2026-12-13**. Deployment of the updated repository to the public website is a separate operator action.
+The repository Mini-Kuzai page reflects the verified V84 scientific and V85 technical publication checkpoints of **2026-12-19**. Deployment of the updated repository to the public website is a separate operator action.
 
 Current state -->
 
@@ -177,7 +177,9 @@ Current state -->
 - canonical narration window --> **5 s to 55 s**
 - publication sinks validated --> GitHub + LinkedIn native video + YouTube public
 - V83+ FINAL publication --> bounded reconciliation + automatic closure GOGIT
-- next scientific step --> **V85 not started / START-DEV-FLOW required**
+- V85 technical FINAL: [GitHub Discussion #38](https://github.com/Kusanagi8200/Mini-Kuzai/discussions/38#discussioncomment-20547138), [YouTube](https://www.youtube.com/shorts/nU2TWAGcWio), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540077197269590016/); [automatic closure GOGIT](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE/blob/main/reports/assistant-results/history/V85-FINAL-DEV-FLOW-AUTO-VERIFY-001.json) PASS (2026-12-19).
+- V85 full real-corpus execution deferred; no new model training
+- next protocol --> **V86 controlled corpus / separate scientific execution authorization**
 
 The website presents verified project state. V84 is a read-only matched-position numerical control on the frozen final V81 checkpoint. Low overlap indicates coordinate-dependent sensitivity, not reasoning or semantic competence. No further optimizer step or BLIND access is authorized.
 

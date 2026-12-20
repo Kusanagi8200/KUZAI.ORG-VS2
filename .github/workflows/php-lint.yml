@@ -19,6 +19,7 @@ jobs:
         run: php -v
       - name: Syntax check
         run: |
+          php -l app/mini-kuzai.php
           php -l app/kuzcoin.php
           php -l app/pages.php
           php -l public/index.php

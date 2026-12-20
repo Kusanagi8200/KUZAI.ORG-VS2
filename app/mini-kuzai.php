@@ -12,7 +12,7 @@ return [
         ],
         [
             'label' => 'CURRENT PHASE',
-            'value' => 'PHASE 03 / V84 CLOSED / V85 NOT STARTED',
+            'value' => 'PHASE 03 / V84 SCIENCE CLOSED / V85 TECHNICAL CLOSED',
         ],
         [
             'label' => 'CONTROLLED CORPUS',
@@ -119,7 +119,7 @@ return [
         ],
         [
             'id' => 'mini-kuzai-status',
-            'title' => '5. CURRENT STATUS / 2026-12-13',
+            'title' => '5. CURRENT STATUS / 2026-12-19',
             'paragraphs' => [
                 'The latest verified scientific milestone is V84, a read-only matched-position comparison of the OLD and TRAIN-refitted diagnostic coordinates on the frozen final V81 checkpoint.',
                 'V84 reproduced the V82 and V83 baselines and completed two identical independent passes on the same 9,170 validation lexical positions. The OLD and REFIT event sets contain 38 and 34 changes respectively, but only 6 overlap. This is coordinate-dependent numerical sensitivity, not evidence of reasoning or semantic competence.',
@@ -218,21 +218,21 @@ return [
             'id' => 'mini-kuzai-dev-flow',
             'title' => '8. DEV-FLOW / VERIFIED PUBLICATION SYSTEM',
             'paragraphs' => [
-                'Mini-Kuzai separates scientific validation from public communication. A scientific result must first pass its committed protocol, tests and immutable GOGIT evidence before FINAL-DEV-FLOW can publish the closing record.',
-                'V84 completed the verified production path across GitHub, YouTube, LinkedIn native video, GitHub media fallback, the committed cross-channel media receipt and automatic read-only GOGIT closure. The bounded reconciler remains the production path for V83+ FINAL publication.',
+                'Mini-Kuzai separates scientific validation from public communication. Scientific FINAL requires committed protocol, tests and immutable GOGIT evidence. An explicitly identified technical FINAL may report engineering closure without claiming a scientific result.',
+                'V85 completed the verified technical FINAL production path across GitHub, YouTube, LinkedIn native video, GitHub media fallback, the committed cross-channel media receipt and automatic read-only GOGIT closure. The bounded reconciler remains the production path for V83+ FINAL publication.',
             ],
             'features' => [
                 [
                     'title' => 'GITHUB',
-                    'text' => 'V84 FINAL published in Discussion #22 with a committed PUBLISHED receipt.',
+                    'text' => 'V85 technical FINAL published in Discussion #38 with a committed PUBLISHED receipt.',
                 ],
                 [
                     'title' => 'LINKEDIN',
-                    'text' => 'V84 FINAL native video published through KUZ-DIN. V83+ FINAL uses native video only; START remains text.',
+                    'text' => 'V85 technical FINAL native video published through KUZ-DIN. V83+ FINAL uses native video only; START remains text.',
                 ],
                 [
                     'title' => 'YOUTUBE',
-                    'text' => 'V84 public FINAL Short: 6480xCb1-9E, produced through the independent Mini-Kuzai_YOUTUBE worker.',
+                    'text' => 'V85 public technical FINAL Short: nU2TWAGcWio, produced through the independent Mini-Kuzai_YOUTUBE worker.',
                 ],
                 [
                     'title' => 'SAFETY',
@@ -240,18 +240,18 @@ return [
                 ],
             ],
             'items' => [
-                'V84 GitHub FINAL: Discussion #22 / comment #20366053.',
-                'V84 YouTube public Short: 6480xCb1-9E.',
-                'V84 LinkedIn native media post: urn:li:ugcPost:7537892533402550273.',
-                'V84 GitHub media fallback: Discussion #22 / comment #20366318.',
-                'V84 automatic closure GOGIT: PASS.',
+                'V85 GitHub technical FINAL: Discussion #38 / comment #20547138.',
+                'V85 YouTube public Short: nU2TWAGcWio.',
+                'V85 LinkedIn native media post: urn:li:ugcPost:7540077197269590016.',
+                'V85 GitHub media fallback: Discussion #38 / comment #20547308.',
+                'V85 automatic closure GOGIT: PASS.',
             ],
         ],
         [
             'id' => 'mini-kuzai-media-flow',
-            'title' => '9. CROSS-CHANNEL MEDIA FLOW / V84 VERIFIED',
+            'title' => '9. CROSS-CHANNEL MEDIA FLOW / V85 TECHNICAL VERIFIED',
             'paragraphs' => [
-                'FLOW-PRESENTATION-001 first validated the communication primitives. V81 through V84 exercised genuine production paths from committed scientific FINAL receipts through automatic brief generation, audited media, YouTube, LinkedIn native video and GitHub media fallback. V83 and V84 completed the bounded automatic closure GOGIT contract.',
+                'FLOW-PRESENTATION-001 first validated the communication primitives. V81 through V84 exercised genuine production paths from committed scientific FINAL receipts through automatic brief generation, audited media, YouTube, LinkedIn native video and GitHub media fallback. V83 and V84 completed the bounded automatic closure GOGIT contract; V85 verified the technical FINAL publication without a scientific execution.',
                 'The canonical media contract remains a 60-second vertical Short with Piper narration from 5 seconds after the start to 5 seconds before the end. The V83+ worker validates narration source duration before commit and closes the verified end-to-end flow with an automatic GOGIT report.',
             ],
             'features' => [
@@ -261,15 +261,15 @@ return [
                 ],
                 [
                     'title' => 'YOUTUBE',
-                    'text' => 'V84 FINAL published publicly as 6480xCb1-9E.',
+                    'text' => 'V85 technical FINAL published publicly as nU2TWAGcWio.',
                 ],
                 [
                     'title' => 'LINKEDIN',
-                    'text' => 'The V84 MP4 was published natively as urn:li:ugcPost:7537892533402550273.',
+                    'text' => 'The V85 MP4 was published natively as urn:li:ugcPost:7540077197269590016.',
                 ],
                 [
                     'title' => 'GITHUB',
-                    'text' => 'Discussion #22 comment #20366318 contains the verified public media fallback.',
+                    'text' => 'Discussion #38 comment #20547308 contains the verified public media fallback.',
                 ],
             ],
             'items' => [
@@ -279,15 +279,15 @@ return [
         ],
         [
             'id' => 'mini-kuzai-next',
-            'title' => '10. NEXT STEP / V85',
+            'title' => '10. NEXT STEP / V86',
             'paragraphs' => [
-                'V84 is scientifically and operationally closed. No additional training is authorized and BLIND remains closed.',
-                'V85 has not started. The next operator boundary is explicit START-DEV-FLOW V85 before scientific work.',
+                'V84 is scientifically closed; V85 is technically closed. The real full-corpus scientific comparison was deferred.',
+                'V86 limits the proposed comparison to the controlled corpus. START publication is separate from scientific execution authorization.',
             ],
             'items' => [
-                'No V85 training is authorized.',
-                'No V85 BLIND access is authorized.',
-                'V85 START has not been published and no V85 scientific result exists yet.',
+                'No training is authorized.',
+                'No BLIND access is authorized.',
+                'No full-corpus V85 scientific result exists; synthetic validation is not model competence evidence.',
                 'Historical V81 through V84 evidence and receipts remain immutable.',
             ],
         ],
