@@ -12,7 +12,7 @@ return [
         ],
         [
             'label' => 'CURRENT PHASE',
-            'value' => 'PHASE 03 / V84 SCIENCE CLOSED / V85 TECHNICAL CLOSED',
+            'value' => 'PHASE 03 / V86 STARTED',
         ],
         [
             'label' => 'CONTROLLED CORPUS',
@@ -20,7 +20,7 @@ return [
         ],
         [
             'label' => 'TRAINING',
-            'value' => 'V62 LINEAGE / V81 CONTINUATION CLOSED / V84 READ-ONLY CONTROL CLOSED',
+            'value' => 'V62-V81 LINEAGE FROZEN / NO NEW TRAINING',
         ],
     ],
 
@@ -30,7 +30,7 @@ return [
             'title' => '1. PROJECT GOAL',
             'paragraphs' => [
                 'Mini-Kuzai starts from a deliberately small language model built from scratch instead of adapting an existing pretrained model.',
-                'The objective is practical and educational: implement the mechanisms directly, run them locally, inspect their outputs, understand their effects, and progressively build toward a more capable conversational model.',
+                'The objective is practical and educational: implement the mechanisms directly, inspect their outputs, understand their effects, and progressively build toward a more capable conversational model. The project is experimental, open source and noncommercial.',
             ],
             'quote' => 'BUILD A LANGUAGE MODEL FROM SCRATCH, TRAIN IT LOCALLY AND INSPECT WHAT HAPPENS INSIDE A TRANSFORMER.',
         ],
@@ -119,8 +119,10 @@ return [
         ],
         [
             'id' => 'mini-kuzai-status',
-            'title' => '5. CURRENT STATUS / 2026-12-19',
+            'title' => '5. CURRENT STATUS / 2026-12-20',
             'paragraphs' => [
+                'V86 START was published on 2026-12-20 on GitHub (Discussion #45) and LinkedIn (one verified START event). Implementation review is next; scientific execution has not started.',
+                'V85 technical closure is verified. The historical full real-corpus comparison was deferred; V85 engineering and synthetic results are not scientific or model competence validation.',
                 'The latest verified scientific milestone is V84, a read-only matched-position comparison of the OLD and TRAIN-refitted diagnostic coordinates on the frozen final V81 checkpoint.',
                 'V84 reproduced the V82 and V83 baselines and completed two identical independent passes on the same 9,170 validation lexical positions. The OLD and REFIT event sets contain 38 and 34 changes respectively, but only 6 overlap. This is coordinate-dependent numerical sensitivity, not evidence of reasoning or semantic competence.',
             ],
@@ -140,6 +142,11 @@ return [
                 'V84 OLD-only / REFIT-only / common / neither: 32 / 28 / 6 / 9,104.',
                 'V84 Jaccard overlap: 9.09%.',
                 'V84 two-pass repeatability and checkpoint SHA-256 integrity: PASS.',
+                'V85 controlled TRAIN: 107 records / 107 segments / 24,539 token IDs; VALIDATION: 36 records / 36 segments / 9,242 token IDs.',
+                'V85 two independent hosted CPU engineering runs; normalization hashes 165/165, TRAIN shard hashes 4/4, runtime pins 18/18.',
+                'V85 synthetic traversal: 272 conversations / 345 segments; four synthetic and two integration jobs verified.',
+                'V85 technical closure: ENGINEERING_CLOSED_SCIENTIFIC_EXECUTION_DEFERRED.',
+                'V86 scientific execution: not authorized / not started.',
                 'Further training authorization: false.',
                 'BLIND access: false.',
                 'Semantic validation complete: false.',
@@ -155,7 +162,7 @@ return [
             'features' => [
                 [
                     'title' => 'TRAINING MIX',
-                    'text' => '272 conversations / 345 segments / 295,416 unique tokens.',
+                    'text' => 'Historical full TRAIN mixture: 272 conversations / 345 segments / 295,416 token IDs per full traversal. Not the V86 controlled scope.',
                 ],
                 [
                     'title' => 'V60',
@@ -224,11 +231,11 @@ return [
             'features' => [
                 [
                     'title' => 'GITHUB',
-                    'text' => 'V85 technical FINAL published in Discussion #38 with a committed PUBLISHED receipt.',
+                    'text' => 'V85 technical FINAL published in Discussion #38; V86 START published in Discussion #45 with a committed PUBLISHED receipt.',
                 ],
                 [
                     'title' => 'LINKEDIN',
-                    'text' => 'V85 technical FINAL native video published through KUZ-DIN. V83+ FINAL uses native video only; START remains text.',
+                    'text' => 'V85 technical FINAL native video published through KUZ-DIN. V86 START text delivery verified by GOGIT with exactly one published event.',
                 ],
                 [
                     'title' => 'YOUTUBE',
@@ -245,6 +252,9 @@ return [
                 'V85 LinkedIn native media post: urn:li:ugcPost:7540077197269590016.',
                 'V85 GitHub media fallback: Discussion #38 / comment #20547308.',
                 'V85 automatic closure GOGIT: PASS.',
+                'V86 START GitHub: Discussion #45 / committed receipt / 2026-12-20.',
+                'V86 LinkedIn START: KUZ-DIN-V86-START-DELIVERY-001 / PASS / one published event.',
+                'V86 START does not authorize scientific execution; no YouTube START publication.',
             ],
         ],
         [
@@ -279,12 +289,17 @@ return [
         ],
         [
             'id' => 'mini-kuzai-next',
-            'title' => '10. NEXT STEP / V86',
+            'title' => '10. V86 / CONTROLLED CORPUS REPRODUCIBILITY',
             'paragraphs' => [
                 'V84 is scientifically closed; V85 is technically closed. The real full-corpus scientific comparison was deferred.',
-                'V86 limits the proposed comparison to the controlled corpus. START publication is separate from scientific execution authorization.',
+                'V86 START publication is complete. The next step is implementation review and synthetic preflight before a separate pinned scientific execution authorization.',
+                'V86 restricts the proposed comparison to exact ordered tokenization, segmentation and TRAIN padding and boundary masks against independent and frozen historical references. VALIDATION remains a separate tokenization control.',
+                'Two fresh independent GitHub-hosted Ubuntu CPU runs are required after authorization. No external pool, BLIND or checkpoint access; no local CPU fallback.',
             ],
             'items' => [
+                'V86 eligible scope: controlled TRAIN 19 files / 107 records / 24,539 token IDs; VALIDATION 18 files / 36 records / 9,242 token IDs.',
+                'These are V85 reference counts; no V86 scientific results yet.',
+                'Scientific execution requires exact implementation and protocol identity, matching arrays, deterministic aggregates, SHA-256 integrity and separate authorization.',
                 'No training is authorized.',
                 'No BLIND access is authorized.',
                 'No full-corpus V85 scientific result exists; synthetic validation is not model competence evidence.',
@@ -300,6 +315,8 @@ return [
             ],
             'items' => [
                 'Build and understand mechanisms before scaling them.',
+                'Use GitHub-hosted Actions for scientific CPU preparation, tokenization, tests, statistics, aggregation and independent reproducibility checks.',
+                'Reserve the local host for authorized GPU-specific operations, protected local data and publication automation. No local scientific CPU fallback without explicit approval.',
                 'Keep TRAIN, VALIDATION and BLIND evaluation separated.',
                 'Use explicit authorization gates before irreversible steps.',
                 'Treat communication publication as separate from scientific authority.',

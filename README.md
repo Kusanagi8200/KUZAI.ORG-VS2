@@ -144,7 +144,7 @@ This site page is **informational only**. No wallet secrets, transaction signing
 
 ## **`MINI-KUZAI CURRENT PUBLIC STATE`**
 
-The repository Mini-Kuzai page reflects the verified V84 scientific and V85 technical publication checkpoints of **2026-12-19**. Deployment of the updated repository to the public website is a separate operator action.
+The repository Mini-Kuzai page reflects the verified V84 scientific, V85 technical closure and V86 START publication checkpoints of **2026-12-20**. Production deployment is verified separately through GOGIT.
 
 Current state -->
 
@@ -179,7 +179,10 @@ Current state -->
 - V83+ FINAL publication --> bounded reconciliation + automatic closure GOGIT
 - V85 technical FINAL: [GitHub Discussion #38](https://github.com/Kusanagi8200/Mini-Kuzai/discussions/38#discussioncomment-20547138), [YouTube](https://www.youtube.com/shorts/nU2TWAGcWio), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540077197269590016/); [automatic closure GOGIT](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE/blob/main/reports/assistant-results/history/V85-FINAL-DEV-FLOW-AUTO-VERIFY-001.json) PASS (2026-12-19).
 - V85 full real-corpus execution deferred; no new model training
-- next protocol --> **V86 controlled corpus / separate scientific execution authorization**
+- active step --> **V86 START published**: [GitHub Discussion #45](https://github.com/Kusanagi8200/Mini-Kuzai/discussions/45), [START receipt](https://github.com/Kusanagi8200/Mini-Kuzai/blob/main/automation/dev-flow/receipts/V86-start.json), [LinkedIn delivery GOGIT PASS](https://github.com/Kusanagi8200/KUZ-DIN/blob/main/reports/assistant-results/history/KUZ-DIN-V86-START-DELIVERY-001.json) (one published event)
+- V86 [controlled-corpus protocol](https://github.com/Kusanagi8200/Mini-Kuzai/blob/main/docs/V86-CONTROLLED-BOUNDARY-PROTOCOL-001.md): 107 TRAIN / 36 VALIDATION records; 24,539 / 9,242 token IDs from the V85 reference, not new results
+- V86 scientific execution --> **not authorized / not started**; workflow review and synthetic preflight next
+- scientific CPU computations --> GitHub-hosted Actions; no FHC2 CPU fallback without explicit approval
 
 The website presents verified project state. V84 is a read-only matched-position numerical control on the frozen final V81 checkpoint. Low overlap indicates coordinate-dependent sensitivity, not reasoning or semantic competence. No further optimizer step or BLIND access is authorized.
 
