@@ -1,17 +1,20 @@
 {
-  "generated_at_utc": "2026-11-11T15:34:15.706291+00:00",
+  "generated_at_utc": "2026-12-20T13:58:58.946938+00:00",
   "results": {
-    "DIFF_CHECK": "PASS",
+    "APACHE_CONFIG": "PASS",
+    "BACKUP": "PASS",
+    "BACKUP_SHA256": "PASS",
+    "DEPLOYED_COMMIT": "9e61ab7a64a9e66111e588ce2deab78b73a0ba9e",
     "HTTP_STATUS": "200",
-    "NEXT_ACTION": "GOOGLE_BRANDING_UPDATE",
+    "NEXT_ACTION": "V86-CONTROLLED-CPU-WORKFLOW-PREFLIGHT",
+    "PAGE_SHA256": "PASS",
     "PHP_SYNTAX": "PASS",
-    "PRIVACY_ROUTE_REGISTERED": "1",
-    "PUBLIC_PAGE_CONTENT": "PASS",
-    "PUBLIC_PAGE_TITLE": "PASS",
     "STEP_STATUS": "PASS",
-    "WORKTREE": "CLEAN"
+    "V86_PAGE_CONTENT": "PASS",
+    "WORKTREE": "CLEAN",
+    "WWW_DATA_ACCESS": "PASS"
   },
   "schema_version": 1,
-  "source_commit": "ef3a2477f203bb4a24b019d8e979ac1f471c9c4b",
-  "step_id": "KUZAI-ORG-OAUTH-PRIVACY-ROUTE-001"
+  "source_commit": "9e61ab7a64a9e66111e588ce2deab78b73a0ba9e",
+  "step_id": "MAJ-KUZAI-ORG-V86-DEPLOY-001"
 }
