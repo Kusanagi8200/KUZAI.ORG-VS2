@@ -1,20 +1,24 @@
 {
-  "generated_at_utc": "2026-12-20T13:58:58.946938+00:00",
+  "generated_at_utc": "2026-12-22T15:04:53.369785+00:00",
   "results": {
     "APACHE_CONFIG": "PASS",
     "BACKUP": "PASS",
     "BACKUP_SHA256": "PASS",
-    "DEPLOYED_COMMIT": "9e61ab7a64a9e66111e588ce2deab78b73a0ba9e",
+    "DEPLOYED_COMMIT": "53cae8c444209602709b2be90775e95ce250a9d3",
     "HTTP_STATUS": "200",
-    "NEXT_ACTION": "V86-CONTROLLED-CPU-WORKFLOW-PREFLIGHT",
+    "NEXT_ACTION": "FINAL_GOGIT_REVIEW",
     "PAGE_SHA256": "PASS",
     "PHP_SYNTAX": "PASS",
+    "PREVIOUS_COMMIT": "4bc6a47c9f144578f909398be96d7974d2838825",
+    "SERVICE_RESTARTED": "0",
     "STEP_STATUS": "PASS",
-    "V86_PAGE_CONTENT": "PASS",
+    "TRAINING_STARTED": "0",
+    "V86_FINAL_PAGE_CONTENT": "PASS",
+    "V87_STARTED": "0",
     "WORKTREE": "CLEAN",
     "WWW_DATA_ACCESS": "PASS"
   },
   "schema_version": 1,
-  "source_commit": "9e61ab7a64a9e66111e588ce2deab78b73a0ba9e",
-  "step_id": "MAJ-KUZAI-ORG-V86-DEPLOY-001"
+  "source_commit": "53cae8c444209602709b2be90775e95ce250a9d3",
+  "step_id": "MAJ-KUZAI-ORG-V86-FINAL-DEPLOY-001"
 }
