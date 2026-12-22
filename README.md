@@ -1,8 +1,9 @@
 #### **`KUZAI.ORG`**
 
+[![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI.ORG-VS2)&#8202;![KUZAI.ORG](https://img.shields.io/badge/KUZAI.ORG-FFFFFF?style=flat-square)&#8202;![HTML](https://img.shields.io/badge/HTML-2EA043?style=flat-square)&#8202;![CSS](https://img.shields.io/badge/CSS-2EA043?style=flat-square)&#8202;![JAVASCRIPT](https://img.shields.io/badge/JAVASCRIPT-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![PUBLIC DEMO](https://img.shields.io/badge/PUBLIC%20DEMO-555555?style=flat-square)&#8202;![PRODUCTION](https://img.shields.io/badge/PRODUCTION-D73A49?style=flat-square)
+
 #### **`KUZAI.ORG IS THE PRESENTATION, DEMONSTRATION AND CONTACT WEBSITE FOR THE KUZAI PROJECT`**
 
-[![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI.ORG-VS2)&#8202;![KUZAI.ORG](https://img.shields.io/badge/KUZAI.ORG-FFFFFF?style=flat-square)&#8202;![HTML](https://img.shields.io/badge/HTML-2EA043?style=flat-square)&#8202;![CSS](https://img.shields.io/badge/CSS-2EA043?style=flat-square)&#8202;![JAVASCRIPT](https://img.shields.io/badge/JAVASCRIPT-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![PUBLIC DEMO](https://img.shields.io/badge/PUBLIC%20DEMO-555555?style=flat-square)&#8202;![PRODUCTION](https://img.shields.io/badge/PRODUCTION-D73A49?style=flat-square)
 
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/KUZAI-LLM3.png">
@@ -59,7 +60,7 @@ Current application integrations include -->
 
 A public frontend demonstration of the KUZAI interface is available at -->
 
-### **https://kuzai.org/demo/**
+### **`https://kuzai.org/demo/`**
 
 The demo is deliberately separated from the private local AI runtime.
 
@@ -108,7 +109,7 @@ See [DEMO.md](DEMO.md) for the demo architecture, safety model and development r
 - **PRIVATE LOCAL PROCESSING OF USER DATA AND FILES**
 - **PUBLIC FRONTEND-ONLY APPLICATION DEMO**
 
-#### **THE PRIVATE APPLICATION AND THE PUBLIC DEMONSTRATION ARE SEPARATE DEPLOYMENT SURFACES.**
+#### **`THE PRIVATE APPLICATION AND THE PUBLIC DEMONSTRATION ARE SEPARATE DEPLOYMENT SURFACES.`**
 
 ## **`THIS REPOSITORY`**
 
@@ -144,12 +145,12 @@ This site page is **informational only**. No wallet secrets, transaction signing
 
 ## **`MINI-KUZAI CURRENT PUBLIC STATE`**
 
-The repository Mini-Kuzai page reflects the verified V84 scientific, V85 technical closure and V86 START publication checkpoints of **2026-12-20**. Production deployment is verified separately through GOGIT.
+The repository Mini-Kuzai page reflects V86 controlled scientific FINAL and historical cross-channel closure (2026-12-20). Last verified production deployment: [V86 START page GOGIT](reports/assistant-results/history/MAJ-KUZAI-ORG-V86-DEPLOY-001.json). The updated FINAL page requires separate synchronized deployment and HTTP validation.
 
 Current state -->
 
 - scientific phase --> Phase 03
-- latest verified scientific step --> **V84 CLOSED**
+- latest verified scientific step --> **V86 CONTROLLED SCIENTIFIC FINAL PASS**
 - training lineage --> **V62 run resumed and closed under V81**
 - final optimizer steps --> **136**
 - final exposure tokens --> **1,181,302**
@@ -179,9 +180,11 @@ Current state -->
 - V83+ FINAL publication --> bounded reconciliation + automatic closure GOGIT
 - V85 technical FINAL: [GitHub Discussion #38](https://github.com/Kusanagi8200/Mini-Kuzai/discussions/38#discussioncomment-20547138), [YouTube](https://www.youtube.com/shorts/nU2TWAGcWio), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540077197269590016/); [automatic closure GOGIT](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE/blob/main/reports/assistant-results/history/V85-FINAL-DEV-FLOW-AUTO-VERIFY-001.json) PASS (2026-12-19).
 - V85 full real-corpus execution deferred; no new model training
-- active step --> **V86 START published**: [GitHub Discussion #45](https://github.com/Kusanagi8200/Mini-Kuzai/discussions/45), [START receipt](https://github.com/Kusanagi8200/Mini-Kuzai/blob/main/automation/dev-flow/receipts/V86-start.json), [LinkedIn delivery GOGIT PASS](https://github.com/Kusanagi8200/KUZ-DIN/blob/main/reports/assistant-results/history/KUZ-DIN-V86-START-DELIVERY-001.json) (one published event)
-- V86 [controlled-corpus protocol](https://github.com/Kusanagi8200/Mini-Kuzai/blob/main/docs/V86-CONTROLLED-BOUNDARY-PROTOCOL-001.md): 107 TRAIN / 36 VALIDATION records; 24,539 / 9,242 token IDs from the V85 reference, not new results
-- V86 scientific execution --> **not authorized / not started**; workflow review and synthetic preflight next
+- historical publication --> **V86 START published**: [GitHub Discussion #45](https://github.com/Kusanagi8200/Mini-Kuzai/discussions/45), [START receipt](https://github.com/Kusanagi8200/Mini-Kuzai/blob/main/automation/dev-flow/receipts/V86-start.json), [LinkedIn delivery GOGIT PASS](https://github.com/Kusanagi8200/KUZ-DIN/blob/main/reports/assistant-results/history/KUZ-DIN-V86-START-DELIVERY-001.json) (one published event)
+- V86 [controlled-corpus protocol](https://github.com/Kusanagi8200/Mini-Kuzai/blob/main/docs/V86-CONTROLLED-BOUNDARY-PROTOCOL-001.md): 107 TRAIN / 36 VALIDATION records; 24,539 / 9,242 exposure token IDs reproduced under the V86 controlled authorization
+- V86 controlled scientific validation CLOSED / PASS (2026-12-20): two independent GitHub-hosted CPU replicas, 107 TRAIN / 36 VALIDATION records, 24,539 / 9,242 exposure token IDs, zero array mismatches, 38 Git blob matches and 20 frozen SHA-256 matches. Peak memory was not observed and the operator accepted that reservation without rerun. No full-corpus or semantic competence claim, checkpoint access, BLIND access or training. V87 has not started.
+- [Scientific FINAL GOGIT](https://github.com/Kusanagi8200/Mini-Kuzai/blob/main/reports/assistant-results/history/PHASE03-SMOLTALK-V86-CONTROLLED-SCIENTIFIC-FINAL-001.json), [GitHub FINAL](https://github.com/Kusanagi8200/Mini-Kuzai/discussions/45#discussioncomment-20569226), [YouTube FINAL](https://www.youtube.com/shorts/fYm3IFbIbdA), [cross-channel receipt](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE/blob/main/automation/publication-receipts/V86-final.json), [automatic closure GOGIT](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE/blob/main/reports/assistant-results/history/V86-FINAL-DEV-FLOW-AUTO-VERIFY-001.json).
+- The historical V86 FINAL receipt and automatic media closure are verified. The later [STEP 12-03E integration audit](https://github.com/Kusanagi8200/KUZAI-AGENTS/blob/main/reports/assistant-results/history/KUZAI-AGENTS-12-03E-INTEGRATION-001.json) passed technical integration, START/FINAL runtime gates and YouTube live checks; LinkedIn evidence is journal-only, live header verification and full automatic closure remain unqualified. No republication or new START is authorized.
 - scientific CPU computations --> GitHub-hosted Actions; no FHC2 CPU fallback without explicit approval
 
 The website presents verified project state. V84 is a read-only matched-position numerical control on the frozen final V81 checkpoint. Low overlap indicates coordinate-dependent sensitivity, not reasoning or semantic competence. No further optimizer step or BLIND access is authorized.
@@ -219,7 +222,7 @@ Canonical production target -->
 
 Project command documentation must always identify the target machine before the command block. Multi-host procedures must separate commands by machine. Sensitive values are never allowed in public GOGIT reports.
 
-The ChatGPT operator command `MAJ-THEKUZNETWORK` audits this repository together with Mini-Kuzai_YOUTUBE, Mini-Kuzai, KUZ-DIN and KUZAI-CHAT. See [MAJ-THEKUZNETWORK.md](MAJ-THEKUZNETWORK.md).
+The ChatGPT operator command `MAJ-THEKUZNETWORK` audits all nine canonical network repositories. See [MAJ-THEKUZNETWORK.md](MAJ-THEKUZNETWORK.md).
 
 ## **`DEPLOYMENT`**
 
@@ -228,5 +231,9 @@ Production deployment documentation is available in [DEPLOY.md](DEPLOY.md).
 The production server treats GitHub as the source of truth. Normal deployment is performed by synchronizing the server with the validated `main` branch using a fast-forward-only pull.
 
 ---
+
+#### **`RELATED LOCAL AI PROJECTS`**
+
+[KUZAI-AGENTS](https://github.com/Kusanagi8200/KUZAI-AGENTS) - local orchestration; [KUZAI-MONITOR](https://github.com/Kusanagi8200/KUZAI-MONITOR) - telemetry; [KUZAI-TRAIN](https://github.com/Kusanagi8200/KUZAI-TRAIN) - independent training feasibility research (STEP 02A PASS). These are repository references, not claims of new deployed site modules.
 
 ##### **`THE KUZ NETWORK - KUSANAGI8200 - @2026`**
