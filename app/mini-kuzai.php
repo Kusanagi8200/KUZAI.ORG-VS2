@@ -12,7 +12,7 @@ return [
         ],
         [
             'label' => 'CURRENT PHASE',
-            'value' => 'PHASE 03 / V86 STARTED',
+            'value' => 'PHASE 03 / V86 CONTROLLED FINAL PASS',
         ],
         [
             'label' => 'CONTROLLED CORPUS',
@@ -119,11 +119,11 @@ return [
         ],
         [
             'id' => 'mini-kuzai-status',
-            'title' => '5. CURRENT STATUS / 2026-12-20',
+            'title' => '5. CURRENT STATUS / 2026-12-22',
             'paragraphs' => [
-                'V86 START was published on 2026-12-20 on GitHub (Discussion #45) and LinkedIn (one verified START event). Implementation review is next; scientific execution has not started.',
+                'V86 controlled scientific FINAL passed on 2026-12-20. Two independent hosted CPU replicas reproduced the controlled TRAIN and VALIDATION preparation. No training or checkpoint access was performed.',
                 'V85 technical closure is verified. The historical full real-corpus comparison was deferred; V85 engineering and synthetic results are not scientific or model competence validation.',
-                'The latest verified scientific milestone is V84, a read-only matched-position comparison of the OLD and TRAIN-refitted diagnostic coordinates on the frozen final V81 checkpoint.',
+                'V84 remains a historical read-only matched-position comparison on the frozen final V81 checkpoint. V86 is a distinct controlled data-preparation reproducibility milestone.',
                 'V84 reproduced the V82 and V83 baselines and completed two identical independent passes on the same 9,170 validation lexical positions. The OLD and REFIT event sets contain 38 and 34 changes respectively, but only 6 overlap. This is coordinate-dependent numerical sensitivity, not evidence of reasoning or semantic competence.',
             ],
             'items' => [
@@ -146,7 +146,7 @@ return [
                 'V85 two independent hosted CPU engineering runs; normalization hashes 165/165, TRAIN shard hashes 4/4, runtime pins 18/18.',
                 'V85 synthetic traversal: 272 conversations / 345 segments; four synthetic and two integration jobs verified.',
                 'V85 technical closure: ENGINEERING_CLOSED_SCIENTIFIC_EXECUTION_DEFERRED.',
-                'V86 scientific execution: not authorized / not started.',
+                'V86 controlled scientific execution: PASS; 2 hosted CPU replicas; 0 array mismatches; 38 Git blob matches; 20 frozen SHA-256 matches. Peak-memory telemetry unavailable and reservation accepted without rerun.',
                 'Further training authorization: false.',
                 'BLIND access: false.',
                 'Semantic validation complete: false.',
@@ -231,15 +231,15 @@ return [
             'features' => [
                 [
                     'title' => 'GITHUB',
-                    'text' => 'V85 technical FINAL published in Discussion #38; V86 START published in Discussion #45 with a committed PUBLISHED receipt.',
+                    'text' => 'V86 START and scientific FINAL published in Discussion #45; immutable FINAL receipt committed.',
                 ],
                 [
                     'title' => 'LINKEDIN',
-                    'text' => 'V85 technical FINAL native video published through KUZ-DIN. V86 START text delivery verified by GOGIT with exactly one published event.',
+                    'text' => 'V86 START text delivery verified; V86 FINAL native video receipt committed. Later direct LinkedIn header verification remains unqualified.',
                 ],
                 [
                     'title' => 'YOUTUBE',
-                    'text' => 'V85 public technical FINAL Short: nU2TWAGcWio, produced through the independent Mini-Kuzai_YOUTUBE worker.',
+                    'text' => 'V86 public FINAL Short: fYm3IFbIbdA, produced through the independent Mini-Kuzai_YOUTUBE worker.',
                 ],
                 [
                     'title' => 'SAFETY',
@@ -254,12 +254,12 @@ return [
                 'V85 automatic closure GOGIT: PASS.',
                 'V86 START GitHub: Discussion #45 / committed receipt / 2026-12-20.',
                 'V86 LinkedIn START: KUZ-DIN-V86-START-DELIVERY-001 / PASS / one published event.',
-                'V86 START does not authorize scientific execution; no YouTube START publication.',
+                'V86 historical automatic media closure GOGIT: PASS. No new publication or V87 authorized.',
             ],
         ],
         [
             'id' => 'mini-kuzai-media-flow',
-            'title' => '9. CROSS-CHANNEL MEDIA FLOW / V85 TECHNICAL VERIFIED',
+            'title' => '9. CROSS-CHANNEL MEDIA FLOW / V86 FINAL VERIFIED',
             'paragraphs' => [
                 'FLOW-PRESENTATION-001 first validated the communication primitives. V81 through V84 exercised genuine production paths from committed scientific FINAL receipts through automatic brief generation, audited media, YouTube, LinkedIn native video and GitHub media fallback. V83 and V84 completed the bounded automatic closure GOGIT contract; V85 verified the technical FINAL publication without a scientific execution.',
                 'The canonical media contract remains a 60-second vertical Short with Piper narration from 5 seconds after the start to 5 seconds before the end. The V83+ worker validates narration source duration before commit and closes the verified end-to-end flow with an automatic GOGIT report.',
@@ -271,15 +271,15 @@ return [
                 ],
                 [
                     'title' => 'YOUTUBE',
-                    'text' => 'V85 technical FINAL published publicly as nU2TWAGcWio.',
+                    'text' => 'V86 FINAL published publicly as fYm3IFbIbdA.',
                 ],
                 [
                     'title' => 'LINKEDIN',
-                    'text' => 'The V85 MP4 was published natively as urn:li:ugcPost:7540077197269590016.',
+                    'text' => 'The V86 MP4 has committed native publication receipt urn:li:ugcPost:7540427350572851200; live header verification not independently qualified.',
                 ],
                 [
                     'title' => 'GITHUB',
-                    'text' => 'Discussion #38 comment #20547308 contains the verified public media fallback.',
+                    'text' => 'Discussion #45 comment #20569267 contains the committed public media fallback.',
                 ],
             ],
             'items' => [
@@ -292,14 +292,14 @@ return [
             'title' => '10. V86 / CONTROLLED CORPUS REPRODUCIBILITY',
             'paragraphs' => [
                 'V84 is scientifically closed; V85 is technically closed. The real full-corpus scientific comparison was deferred.',
-                'V86 START publication is complete. The next step is implementation review and synthetic preflight before a separate pinned scientific execution authorization.',
-                'V86 restricts the proposed comparison to exact ordered tokenization, segmentation and TRAIN padding and boundary masks against independent and frozen historical references. VALIDATION remains a separate tokenization control.',
-                'Two fresh independent GitHub-hosted Ubuntu CPU runs are required after authorization. No external pool, BLIND or checkpoint access; no local CPU fallback.',
+                'V86 controlled scientific FINAL and historical media closure are complete. V87 has not started.',
+                'V86 reproduced exact ordered tokenization, segmentation and TRAIN padding and boundary masks against independent and frozen historical references. VALIDATION remained a separate tokenization control.',
+                'Two independent GitHub-hosted Ubuntu CPU replicas passed under the reviewed authorization. No external pool, BLIND or checkpoint access; no local CPU fallback.',
             ],
             'items' => [
                 'V86 eligible scope: controlled TRAIN 19 files / 107 records / 24,539 token IDs; VALIDATION 18 files / 36 records / 9,242 token IDs.',
-                'These are V85 reference counts; no V86 scientific results yet.',
-                'Scientific execution requires exact implementation and protocol identity, matching arrays, deterministic aggregates, SHA-256 integrity and separate authorization.',
+                'V86 reproduced the reference counts with zero array mismatches. No semantic validation or model competence claim.',
+                'V86 exact implementation and protocol identity, matching arrays, deterministic aggregates and SHA-256 checks passed. Further execution requires separate authorization.',
                 'No training is authorized.',
                 'No BLIND access is authorized.',
                 'No full-corpus V85 scientific result exists; synthetic validation is not model competence evidence.',
