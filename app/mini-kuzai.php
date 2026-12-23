@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 return [
-    'intro' => 'MINI-KUZAI IS A LOCAL LANGUAGE-MODEL LABORATORY BUILT FROM SCRATCH TO UNDERSTAND HOW A TRANSFORMER LEARNS, INSPECT ITS INTERNAL BEHAVIOR, AND PROGRESS TOWARD A SMALL CONTROLLED CONVERSATIONAL MODEL.',
+    'intro' => 'MINI-KUZAI IS AN OPEN-SOURCE LANGUAGE MODEL RESEARCH LABORATORY BUILT FROM SCRATCH, SUPPORTED BY HYBRID COMPUTE, LOCAL AI AGENTS, CONTROLLED TRAINING INFRASTRUCTURE, LIVE TELEMETRY AND REPRODUCIBLE SCIENCE.',
 
     'meta' => [
         [
@@ -35,8 +35,22 @@ return [
             'quote' => 'BUILD A LANGUAGE MODEL FROM SCRATCH, TRAIN IT LOCALLY AND INSPECT WHAT HAPPENS INSIDE A TRANSFORMER.',
         ],
         [
+            'id' => 'mini-kuzai-infrastructure',
+            'title' => '2. HYBRID AI INFRASTRUCTURE',
+            'paragraphs' => [
+                'Local GPU execution, GitHub-hosted CPU research and public VPS services are separated. The local assistant is distinct from the Mini-Kuzai research model.',
+            ],
+            'features' => [
+                ['title' => 'PRIMARY NODE', 'text' => 'Ubuntu Linux, Intel Core i9-13900H, 32 GB RAM, NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM.'],
+                ['title' => 'SECONDARY NODE', 'text' => 'Linux Mint and RTX 3050 for local access and interface testing.'],
+                ['title' => 'LOCAL INFERENCE', 'text' => 'llama.cpp with Qwen3.5-9B Q4_K_M observed on 2026-12-23.'],
+                ['title' => 'HOSTED CPU', 'text' => 'GitHub Actions for reviewed preparation, tests and independent replicas.'],
+                ['title' => 'PUBLIC VPS', 'text' => 'Debian, Apache and PHP for public presentation and guarded publication services.'],
+            ],
+        ],
+        [
             'id' => 'mini-kuzai-phase-01',
-            'title' => '2. PHASE 01 / TRANSFORMER LAB',
+            'title' => '3. PHASE 01 / TRANSFORMER LAB',
             'paragraphs' => [
                 'Phase 01 established the first complete Mini-Kuzai language-model laboratory. The frozen model is intentionally tiny so matrices, gradients, attention heads, residual updates and token probabilities can be inspected directly.',
                 'The repository preserves the complete learning sequence from tokenization and embeddings through attention, training, ablations and interpretability.',
@@ -62,7 +76,7 @@ return [
         ],
         [
             'id' => 'mini-kuzai-phase-03',
-            'title' => '3. PHASE 03 / CONVERSATIONAL MODEL',
+            'title' => '4. PHASE 03 / CONVERSATIONAL MODEL',
             'paragraphs' => [
                 'Phase 03 moves beyond the pedagogical baseline toward a new conversational model trained from scratch. Bounded V60, V61 and V62 training runs were executed, then V62 was frozen at its mandatory cycle-2 review.',
                 'V63-V80 were read-only diagnostics over that checkpoint. V81 then resumed the same frozen V62 run lineage under an explicit bounded authorization and closed the remaining initial-window budget without changing tokenizer, architecture, corpus or objective.',
@@ -88,7 +102,7 @@ return [
         ],
         [
             'id' => 'mini-kuzai-corpus',
-            'title' => '4. CONTROLLED CORPUS',
+            'title' => '5. CONTROLLED CORPUS',
             'paragraphs' => [
                 'The controlled Phase 03 corpus contains 179 records distributed across 65 semantic groups. TRAIN, VALIDATION and BLIND TEST material is kept separate to evaluate generalization instead of simple reproduction.',
             ],
@@ -119,7 +133,7 @@ return [
         ],
         [
             'id' => 'mini-kuzai-status',
-            'title' => '5. CURRENT STATUS / 2026-12-22',
+            'title' => '6. CURRENT STATUS / 2026-12-23',
             'paragraphs' => [
                 'V86 controlled scientific FINAL passed on 2026-12-20. Two independent hosted CPU replicas reproduced the controlled TRAIN and VALIDATION preparation. No training or checkpoint access was performed.',
                 'V85 technical closure is verified. The historical full real-corpus comparison was deferred; V85 engineering and synthetic results are not scientific or model competence validation.',
@@ -154,7 +168,7 @@ return [
         ],
         [
             'id' => 'mini-kuzai-training',
-            'title' => '6. CONTROLLED TRAINING / V59-V81 CLOSED',
+            'title' => '7. CONTROLLED TRAINING / V59-V81 CLOSED',
             'paragraphs' => [
                 'V59 finalized the reviewed training mixture. V60 established numerical learning but failed fixed EOS completion probes. V61 strengthened terminal EOS behavior but produced excessive intermediate EOS predictions.',
                 'V62 introduced pairwise boundary-margin constraints. TRAIN RUN 001 stopped at the mandatory cycle-2 milestone. V81 later resumed that exact frozen run with the unchanged trainer and objective and closed the remaining authorized initial-window exposure budget.',
@@ -179,8 +193,72 @@ return [
             ],
         ],
         [
+            'id' => 'mini-kuzai-train-support',
+            'title' => '8. KUZAI-TRAIN / TECHNICAL SUPPORT',
+            'paragraphs' => [
+                'Mini-Kuzai remains the exclusive scientific authority. KUZAI-TRAIN provides complementary technical preparation, historical consultation and protected telemetry, not independent training authorization.',
+            ],
+            'features' => [
+                ['title' => 'CPU TESTS', 'text' => '104 tests passed during integration qualification.'],
+                ['title' => 'HISTORICAL CONSULTATION', 'text' => 'Read-only training information through KUZAI-AGENTS.'],
+                ['title' => 'TELEMETRY', 'text' => 'Protected historical snapshots integrated with KUZAI-MONITOR.'],
+            ],
+            'items' => [
+                'Exact generated LLM answer validation remains unconfirmed.',
+                'Dynamic live training graphs remain deferred.',
+                'Explicit next-run binding is required. No training authorized.',
+            ],
+        ],
+        [
+            'id' => 'mini-kuzai-agents',
+            'title' => '9. KUZAI-AGENTS / LOCAL ORCHESTRATION',
+            'paragraphs' => [
+                'Local Python agents use llama.cpp, bounded tools and SQLite task, request and event records. Scientific authorization and privileged publication credentials remain separate.',
+            ],
+            'features' => [
+                ['title' => 'RUNTIME', 'text' => 'Cross-profile qualification: 18/18 checks passed.'],
+                ['title' => 'CPU TESTS', 'text' => '190 tests passed during integration qualification.'],
+                ['title' => 'WORKFLOW GATES', 'text' => 'Technical START and FINAL integration gates with unauthorized execution protection.'],
+            ],
+            'items' => [
+                'New authorized START and FINAL execution remains to be qualified.',
+            ],
+        ],
+        [
+            'id' => 'mini-kuzai-monitor',
+            'title' => '10. KUZAI-MONITOR / LIVE TELEMETRY',
+            'paragraphs' => [
+                'The local PHP dashboard observes infrastructure and inference without additional inference requests during normal monitoring.',
+            ],
+            'features' => [
+                ['title' => 'SYSTEM', 'text' => 'GPU, VRAM, temperature, CPU, RAM, storage and network.'],
+                ['title' => 'INFERENCE', 'text' => 'Native counters and estimated live decoding throughput.'],
+                ['title' => 'AGENTS AND TRAINING', 'text' => 'Protected agent activity and historical training snapshots.'],
+                ['title' => 'LIVE HISTORY', 'text' => 'One-second polling and rolling browser-memory history.'],
+            ],
+            'items' => [
+                'Decode-rate validation: 30 samples, mean relative error 0.30%, maximum 3.24%.',
+                'Browser history is not persistent across reloads.',
+                'Dynamic training graphs and standalone repository reconciliation remain pending.',
+            ],
+        ],
+        [
+            'id' => 'mini-kuzai-automation',
+            'title' => '11. DEVELOPMENT AUTOMATION / GOGIT',
+            'paragraphs' => [
+                'GitHub Actions executes reviewed CPU protocols. GOGIT and GOGIT-LITE provide structured evidence and terminal reporting. Local systemd services coordinate bounded workers.',
+            ],
+            'features' => [
+                ['title' => 'INTEGRITY', 'text' => 'Timestamped backups, SHA-256 verification and Git traceability.'],
+                ['title' => 'CONTROL', 'text' => 'Explicit authorization gates separate research, deployment and publication.'],
+            ],
+            'items' => [
+                'Historical V86 closure passed. New end-to-end automatic closure and live LinkedIn header verification remain unqualified.',
+            ],
+        ],
+        [
             'id' => 'mini-kuzai-diagnostics',
-            'title' => '7. READ-ONLY RESEARCH / V63-V84',
+            'title' => '12. READ-ONLY RESEARCH / V63-V84',
             'paragraphs' => [
                 'V63-V74 investigated generation failures, EOS calibration, token-frequency effects, output-head concentration, precision, hidden-state anisotropy and frequency-prior confounds.',
                 'V75-V80 progressively tested whether the dominant residual signal transfers across splits, survives frequency residualization, responds to context order, can be separated from rebatching noise, and is merely a near-zero boundary effect. V82 replayed the frozen context-order diagnostic after V81, then V83 refitted the TRAIN-derived coordinate on the same final checkpoint without additional training. V84 compared the positions affected in both coordinates.',
@@ -223,7 +301,7 @@ return [
         ],
         [
             'id' => 'mini-kuzai-dev-flow',
-            'title' => '8. DEV-FLOW / VERIFIED PUBLICATION SYSTEM',
+            'title' => '13. DEV-FLOW / VERIFIED PUBLICATION SYSTEM',
             'paragraphs' => [
                 'Mini-Kuzai separates scientific validation from public communication. Scientific FINAL requires committed protocol, tests and immutable GOGIT evidence. An explicitly identified technical FINAL may report engineering closure without claiming a scientific result.',
                 'V85 completed the verified technical FINAL production path across GitHub, YouTube, LinkedIn native video, GitHub media fallback, the committed cross-channel media receipt and automatic read-only GOGIT closure. The bounded reconciler remains the production path for V83+ FINAL publication.',
@@ -259,7 +337,7 @@ return [
         ],
         [
             'id' => 'mini-kuzai-media-flow',
-            'title' => '9. CROSS-CHANNEL MEDIA FLOW / V86 FINAL VERIFIED',
+            'title' => '14. CROSS-CHANNEL MEDIA FLOW / V86 FINAL VERIFIED',
             'paragraphs' => [
                 'FLOW-PRESENTATION-001 first validated the communication primitives. V81 through V84 exercised genuine production paths from committed scientific FINAL receipts through automatic brief generation, audited media, YouTube, LinkedIn native video and GitHub media fallback. V83 and V84 completed the bounded automatic closure GOGIT contract; V85 verified the technical FINAL publication without a scientific execution.',
                 'The canonical media contract remains a 60-second vertical Short with Piper narration from 5 seconds after the start to 5 seconds before the end. The V83+ worker validates narration source duration before commit and closes the verified end-to-end flow with an automatic GOGIT report.',
@@ -289,7 +367,7 @@ return [
         ],
         [
             'id' => 'mini-kuzai-next',
-            'title' => '10. V86 / CONTROLLED CORPUS REPRODUCIBILITY',
+            'title' => '15. V86 / CONTROLLED CORPUS REPRODUCIBILITY',
             'paragraphs' => [
                 'V84 is scientifically closed; V85 is technically closed. The real full-corpus scientific comparison was deferred.',
                 'V86 controlled scientific FINAL and historical media closure are complete. V87 has not started.',
@@ -308,7 +386,7 @@ return [
         ],
         [
             'id' => 'mini-kuzai-method',
-            'title' => '11. DEVELOPMENT METHOD',
+            'title' => '16. DEVELOPMENT METHOD',
             'paragraphs' => [
                 'Mini-Kuzai follows an experimental workflow: define a bounded mechanism or hypothesis, execute it, inspect the data and outputs, verify the behavior, document the result, then integrate it into the next stage.',
                 'Historical reports, receipts, datasets and frozen protocols are preserved so the progression remains reproducible and auditable.',
@@ -324,8 +402,22 @@ return [
             ],
         ],
         [
+            'id' => 'mini-kuzai-roadmap',
+            'title' => '17. RESEARCH AND INFRASTRUCTURE ROADMAP',
+            'paragraphs' => [
+                'The next scientific milestone requires a separately reviewed protocol and explicit authorization.',
+            ],
+            'items' => [
+                'Preserve frozen V81 checkpoint and V86 evidence.',
+                'Maintain TRAIN, VALIDATION and BLIND isolation.',
+                'Qualify explicit run binding and dynamic training telemetry.',
+                'Reconcile monitoring sources and qualify the next authorized automation cycle.',
+                'V87 has not started.',
+            ],
+        ],
+        [
             'id' => 'mini-kuzai-repository',
-            'title' => '12. PUBLIC REPOSITORIES',
+            'title' => '18. PUBLIC REPOSITORIES',
             'paragraphs' => [
                 'The Mini-Kuzai repository remains the scientific and technical reference. The companion Mini-Kuzai_YOUTUBE repository contains the Short renderer and YouTube publication pipeline. KUZ-DIN provides the guarded LinkedIn publication layer.',
                 'KUZAI.ORG presents the verified project state to a public audience without exposing local model endpoints, credentials or private infrastructure.',
@@ -333,7 +425,10 @@ return [
             'items' => [
                 'github.com/Kusanagi8200/Mini-Kuzai',
                 'github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE',
-                'github.com/Kusanagi8200/KUZ-DIN',
+                'github.com/Kusanagi8200/KUZAI-TRAIN',
+                'github.com/Kusanagi8200/KUZAI-AGENTS',
+                'github.com/Kusanagi8200/KUZAI-MONITOR',
+                'github.com/Kusanagi8200/KUZAI-CHAT',
                 'github.com/Kusanagi8200/KUZAI.ORG-VS2',
             ],
         ],
