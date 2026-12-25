@@ -587,6 +587,89 @@
         }
 
     </style>
+<style id="kuzai-extensa-demo-layout">
+        .chat-header {
+            display: grid !important;
+            grid-template-columns: auto minmax(0, 1fr) auto !important;
+            align-items: center !important;
+            gap: 12px !important;
+        }
+
+        .chat-header > div:first-child {
+            grid-column: 1;
+            grid-row: 1;
+        }
+
+        .chat-header > .chat-actions {
+            grid-column: 3;
+            grid-row: 1;
+        }
+
+        #kuzaiGenerationMeter {
+            grid-column: 2;
+            grid-row: 1;
+            justify-self: center;
+            display: flex !important;
+            flex-direction: row !important;
+            align-items: center !important;
+            gap: 8px;
+            padding: 6px 10px;
+            width: max-content;
+            background: #fff !important;
+            color: #000 !important;
+            border: 0 !important;
+            border-radius: 0;
+            pointer-events: none;
+            white-space: nowrap;
+        }
+
+        #kuzaiGenerationMeter,
+        #kuzaiGenerationMeter *,
+        .chat-header:hover #kuzaiGenerationMeter,
+        .chat-header:hover #kuzaiGenerationMeter * {
+            font-family: Anta, sans-serif !important;
+            font-size: 12px !important;
+            font-weight: 400 !important;
+            line-height: 1.2 !important;
+            letter-spacing: 0 !important;
+            color: #000 !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            transform: none !important;
+            scale: 1 !important;
+            filter: none !important;
+            text-shadow: none !important;
+            animation: none !important;
+            transition: none !important;
+        }
+
+        @media (max-width: 1100px) {
+            .chat-header {
+                grid-template-columns: minmax(0, 1fr) auto !important;
+            }
+
+            .chat-header > .chat-actions {
+                grid-column: 1 / -1;
+                grid-row: 2;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .chat-header {
+                grid-template-columns: minmax(0, 1fr) !important;
+            }
+
+            #kuzaiGenerationMeter {
+                grid-column: 1;
+                grid-row: 2;
+            }
+
+            .chat-header > .chat-actions {
+                grid-column: 1;
+                grid-row: 3;
+            }
+        }
+        </style>
 </head>
 
 <body>
@@ -631,6 +714,14 @@
                 <div>
                     <p class="section-kicker demo-memories-title">MEMORIES SYSTEM UP</p>
                     <h2 class="demo-start-process-title">/Start a new process/</h2>
+                </div>
+
+                <div id="kuzaiGenerationMeter"
+                     class="kuzai-generation-meter"
+                     aria-label="Illustrative generation meter">
+                    <span>LIVE</span>
+                    <strong>0 tok/s</strong>
+                    <span>DEMO / IDLE</span>
                 </div>
 
                 <div class="chat-actions">
@@ -741,7 +832,7 @@
 
             <div class="side-card">
                 <p class="section-kicker">BACKEND</p>
-                <h3>llama.cpp</h3>
+                <h3>Extensa / Qwen4</h3>
 
                 <div class="kv">
                     <span>Endpoint</span>
@@ -750,12 +841,27 @@
 
                 <div class="kv">
                     <span>Model in use</span>
-                    <strong>LOCAL MODEL</strong>
+                    <strong>Qwen4-35B-A3B</strong>
                 </div>
 
                 <div class="kv">
                     <span>Generation mode</span>
                     <strong>STATIC DEMONSTRATION</strong>
+                </div>
+
+                <div class="kv">
+                    <span>Quantization</span>
+                    <strong>NVFP4 / DFlash2</strong>
+                </div>
+
+                <div class="kv">
+                    <span>KV cache</span>
+                    <strong>INT8</strong>
+                </div>
+
+                <div class="kv">
+                    <span>Reference context</span>
+                    <strong>16,384 tokens</strong>
                 </div>
             </div>
 

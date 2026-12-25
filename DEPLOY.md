@@ -133,7 +133,7 @@ The public demo is intentionally separate from the private KUZAI runtime.
 
 It must not expose -->
 
-- llama.cpp inference endpoints
+- Extensa or other private inference endpoints
 - SearXNG internal endpoints
 - local file-upload APIs
 - Piper TTS runtime endpoints

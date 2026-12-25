@@ -18,7 +18,7 @@ return [
         'title' => 'KUZAI AI / WHITE PAPER',
         'seo_title' => 'KUZAI AI White Paper | Local AI Architecture',
         'kicker' => '',
-        'meta_description' => 'Explore the KUZAI AI architecture by Kusanagi8200: llama.cpp inference, local files, SearXNG web search, TTS, custom profiles and Git-RAG.',
+        'meta_description' => 'Explore the KUZAI AI architecture by Kusanagi8200: Extensa and Qwen4 local inference, local files, SearXNG web search, TTS, custom profiles and Git-RAG.',
         'whitepaper' => $whitePaper,
     ],
 

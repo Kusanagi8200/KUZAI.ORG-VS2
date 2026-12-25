@@ -43,7 +43,7 @@ return [
             'features' => [
                 ['title' => 'PRIMARY NODE', 'text' => 'Ubuntu Linux, Intel Core i9-13900H, 32 GB RAM, NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM.'],
                 ['title' => 'SECONDARY NODE', 'text' => 'Linux Mint and RTX 3050 for local access and interface testing.'],
-                ['title' => 'LOCAL INFERENCE', 'text' => 'llama.cpp with Qwen3.5-9B Q4_K_M observed on 2026-12-23.'],
+                ['title' => 'LOCAL INFERENCE', 'text' => 'Extensa v0.8.2 with Qwen4-35B-A3B NVFP4, DFlash2 and INT8 KV cache, operational since 2026-12-25. This shared inference backend is separate from the Mini-Kuzai from-scratch research model.'],
                 ['title' => 'HOSTED CPU', 'text' => 'GitHub Actions for reviewed preparation, tests and independent replicas.'],
                 ['title' => 'PUBLIC VPS', 'text' => 'Debian, Apache and PHP for public presentation and guarded publication services.'],
             ],
@@ -213,7 +213,7 @@ return [
             'id' => 'mini-kuzai-agents',
             'title' => '9. KUZAI-AGENTS / LOCAL ORCHESTRATION',
             'paragraphs' => [
-                'Local Python agents use llama.cpp, bounded tools and SQLite task, request and event records. Scientific authorization and privileged publication credentials remain separate.',
+                'Local Python agents use Extensa, bounded tools and SQLite task, request and event records. Scientific authorization and privileged publication credentials remain separate.',
             ],
             'features' => [
                 ['title' => 'RUNTIME', 'text' => 'Cross-profile qualification: 18/18 checks passed.'],

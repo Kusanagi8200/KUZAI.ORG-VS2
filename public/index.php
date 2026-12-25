@@ -185,7 +185,7 @@ $visitCountDisplay = $visitCount !== null
                             </p>
 
                             <p class="hero__evolution-line">
-                                OPENAI-COMPATIBLE LOCAL INFERENCE THROUGH LLAMA.CPP WITH OPERATOR-CONTROLLED MODEL SELECTION
+                                OPENAI-COMPATIBLE LOCAL INFERENCE THROUGH EXTENSA WITH QWEN4-35B-A3B, NVFP4 AND DFLASH2
                             </p>
 
                             <p class="hero__evolution-line">
@@ -534,7 +534,7 @@ $visitCountDisplay = $visitCount !== null
                                                         <span aria-hidden="true">→</span>
                                                         REQUEST CONTEXT ASSEMBLY
                                                         <span aria-hidden="true">→</span>
-                                                        LOCAL LLAMA.CPP INFERENCE
+                                                        LOCAL EXTENSA / QWEN4 INFERENCE
                                                         <span aria-hidden="true">→</span>
                                                         TEXT RESPONSE
                                                         <span aria-hidden="true">→</span>
@@ -569,7 +569,7 @@ $visitCountDisplay = $visitCount !== null
                                                     </p>
 
                                                     <p class="architecture-text-flow__line">
-                                                        LLAMA.CPP — 127.0.0.1:8080
+                                                        EXTENSA / QWEN4 — PRIVATE LOCAL API
                                                         <span aria-hidden="true">/</span>
                                                         SEARXNG — 127.0.0.1:8888
                                                         <span aria-hidden="true">/</span>
@@ -633,7 +633,7 @@ $visitCountDisplay = $visitCount !== null
                                                         <span aria-hidden="true">+</span>
                                                         OPTIONAL WEB CONTEXT
                                                         <span aria-hidden="true">→</span>
-                                                        LOCAL LLAMA.CPP INFERENCE
+                                                        LOCAL EXTENSA / QWEN4 INFERENCE
                                                         <span aria-hidden="true">→</span>
                                                         TEXT RESPONSE WITH SOURCE URLS
                                                     </p>
@@ -697,7 +697,7 @@ $visitCountDisplay = $visitCount !== null
                                                     <p class="architecture-text-flow__line">
                                                         ASSEMBLED REQUEST CONTEXT
                                                         <span aria-hidden="true">→</span>
-                                                        LOCAL LLAMA.CPP INFERENCE
+                                                        LOCAL EXTENSA / QWEN4 INFERENCE
                                                         <span aria-hidden="true">→</span>
                                                         TEXT RESPONSE
                                                         <span aria-hidden="true">→</span>

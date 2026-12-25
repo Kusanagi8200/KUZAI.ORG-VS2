@@ -1,5 +1,42 @@
 #### **`KUZAI.ORG`**
 
+
+## Operational inference architecture - 2026-12-25
+
+The shared local inference backend is Extensa v0.8.2,
+running Qwen4-35B-A3B with NVFP4 quantization, DFlash2
+speculative decoding and INT8 KV cache.
+
+Reference hardware: Intel Core i9-13900H, 32 GB system RAM,
+NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM.
+
+- Operational context: 16,384 tokens.
+- Experimentally qualified context: 131,072 tokens.
+- OpenAI-compatible REST API, SSE streaming and tool calling qualified.
+- KUZAI-CHAT: local conversation and generation telemetry.
+- KUZAI-AGENTS: bounded tools and local orchestration.
+- KUZAI-MONITOR: native inference and resource telemetry.
+- KUZAI-TRAIN: controlled training infrastructure.
+- Mini-Kuzai: independent from-scratch LLM research.
+- KUZ-TENSA: inference qualification and deployment.
+
+The public application demo is static and does not connect
+to the private inference engine. Its generation meter is
+illustrative and does not report live performance.
+
+Git-RAG embeddings and complementary service regression
+tests remain subject to separate qualification.
+
+### Project repositories
+
+- https://github.com/Kusanagi8200/KUZ-TENSA
+- https://github.com/Kusanagi8200/KUZAI-CHAT
+- https://github.com/Kusanagi8200/KUZAI-AGENTS
+- https://github.com/Kusanagi8200/KUZAI-MONITOR
+- https://github.com/Kusanagi8200/KUZAI-TRAIN
+- https://github.com/Kusanagi8200/Mini-Kuzai
+
+
 [![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI.ORG-VS2)&#8202;![KUZAI.ORG](https://img.shields.io/badge/KUZAI.ORG-FFFFFF?style=flat-square)&#8202;![HTML](https://img.shields.io/badge/HTML-2EA043?style=flat-square)&#8202;![CSS](https://img.shields.io/badge/CSS-2EA043?style=flat-square)&#8202;![JAVASCRIPT](https://img.shields.io/badge/JAVASCRIPT-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![PUBLIC DEMO](https://img.shields.io/badge/PUBLIC%20DEMO-555555?style=flat-square)&#8202;![PRODUCTION](https://img.shields.io/badge/PRODUCTION-D73A49?style=flat-square)
 
 #### **`KUZAI.ORG IS THE PRESENTATION, DEMONSTRATION AND CONTACT WEBSITE FOR THE KUZAI PROJECT`**
@@ -48,7 +85,7 @@ The application provides a web interface for interacting with a locally hosted l
 
 Current application integrations include -->
 
-- local LLM inference through **llama.cpp**
+- local LLM inference through **Extensa / Qwen4**
 - local web search through **SearXNG**
 - file upload and file-content analysis
 - local voice synthesis through **Piper TTS**
@@ -96,7 +133,7 @@ See [DEMO.md](DEMO.md) for the demo architecture, safety model and development r
 ## **`KUZAI AI FEATURES`**
 
 - **LOCAL AI CHAT WITH LOCAL LLM INFERENCE**
-- **LLAMA.CPP MODEL SERVER INTEGRATION**
+- **EXTENSA / QWEN4 MODEL SERVER INTEGRATION**
 - **LOCAL WEB SEARCH THROUGH SEARXNG**
 - **WEB RESULT INJECTION INTO AI CONTEXT**
 - **FILE UPLOAD AND FILE CONTENT ANALYSIS**

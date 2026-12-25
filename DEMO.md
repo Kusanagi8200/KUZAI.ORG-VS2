@@ -81,7 +81,7 @@ The main demo reproduces the KUZAI application shell and exposes navigation to t
 
 Backend actions remain disabled.
 
-The page must not submit prompts to llama.cpp, perform web search, upload files, generate TTS audio or expose internal runtime information.
+The page must not submit prompts to Extensa or any private inference backend, perform web search, upload files, generate TTS audio or expose internal runtime information.
 
 ## GIT-RAG DEMO
 
@@ -134,7 +134,7 @@ The real Custom LLM implementation remains in the private/local KUZAI applicatio
 The demo must remain isolated from -->
 
 ```text
-llama.cpp
+Extensa / Qwen4
 SearXNG
 Piper TTS
 private upload APIs
@@ -197,10 +197,20 @@ curl -I https://kuzai.org/demo/modules/custom-llm/editor.html
 
 The demo is a presentation layer.
 
-The real KUZAI application continues to use the private/local architecture documented in the KUZAI-CHAT repository, including llama.cpp, SearXNG, file processing, Piper TTS, Custom LLM profiles, Git-RAG and local runtime services.
+The real KUZAI application continues to use the private/local architecture documented in the KUZAI-CHAT repository, including Extensa, SearXNG, file processing, Piper TTS, Custom LLM profiles, Git-RAG and local runtime services.
 
 The demo must not weaken that separation. 
 
 ---
 
 ##### **`THE KUZ NETWORK - KUSANAGI8200 - @2026`**
+
+
+## Extensa interface reference
+
+The public demo reproduces the Qwen4-35B-A3B interface,
+including the centered generation meter and responsive layout.
+
+The meter remains at 0 tok/s in DEMO / IDLE mode.
+No live metrics, inference requests or private API calls
+are performed.
