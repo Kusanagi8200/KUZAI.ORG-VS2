@@ -1,43 +1,10 @@
 #### **`KUZAI.ORG`**
 
 
-## Operational inference architecture - 2026-12-25
-
-The shared local inference backend is Extensa v0.8.2,
-running Qwen4-35B-A3B with NVFP4 quantization, DFlash2
-speculative decoding and INT8 KV cache.
-
-Reference hardware: Intel Core i9-13900H, 32 GB system RAM,
-NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM.
-
-- Operational context: 16,384 tokens.
-- Experimentally qualified context: 131,072 tokens.
-- OpenAI-compatible REST API, SSE streaming and tool calling qualified.
-- KUZAI-CHAT: local conversation and generation telemetry.
-- KUZAI-AGENTS: bounded tools and local orchestration.
-- KUZAI-MONITOR: native inference and resource telemetry.
-- KUZAI-TRAIN: controlled training infrastructure.
-- Mini-Kuzai: independent from-scratch LLM research.
-- KUZ-TENSA: inference qualification and deployment.
-
-The public application demo is static and does not connect
-to the private inference engine. Its generation meter is
-illustrative and does not report live performance.
-
-Git-RAG embeddings and complementary service regression
-tests remain subject to separate qualification.
-
-### Project repositories
-
-- https://github.com/Kusanagi8200/KUZ-TENSA
-- https://github.com/Kusanagi8200/KUZAI-CHAT
-- https://github.com/Kusanagi8200/KUZAI-AGENTS
-- https://github.com/Kusanagi8200/KUZAI-MONITOR
-- https://github.com/Kusanagi8200/KUZAI-TRAIN
-- https://github.com/Kusanagi8200/Mini-Kuzai
-
-
 [![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI.ORG-VS2)&#8202;![KUZAI.ORG](https://img.shields.io/badge/KUZAI.ORG-FFFFFF?style=flat-square)&#8202;![HTML](https://img.shields.io/badge/HTML-2EA043?style=flat-square)&#8202;![CSS](https://img.shields.io/badge/CSS-2EA043?style=flat-square)&#8202;![JAVASCRIPT](https://img.shields.io/badge/JAVASCRIPT-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![PUBLIC DEMO](https://img.shields.io/badge/PUBLIC%20DEMO-555555?style=flat-square)&#8202;![PRODUCTION](https://img.shields.io/badge/PRODUCTION-D73A49?style=flat-square)
+
+
+---
 
 #### **`KUZAI.ORG IS THE PRESENTATION, DEMONSTRATION AND CONTACT WEBSITE FOR THE KUZAI PROJECT`**
 
@@ -48,14 +15,20 @@ tests remain subject to separate qualification.
  <img alt="KUZAI AI project illustration" src="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/KUZAI-LLM3.png">
 </picture> 
 
-## **`RELEASE VERSION`**
+
+---
+
+#### **`RELEASE VERSION`**
 
 - **Current pre-release -->** `1.0.0-beta.1`
 - **Header label -->** `A KUZ NETWORK SOLUTION - BETA 1.0.0`
 - **Public application demo -->** `1.0.0-beta.1 · DEMO` (shares the site release, but remains frontend-only)
 - **Version policy -->** KUZAI.ORG and KUZAI-CHAT each track independent release sequences. The `1.0.0` stable version is reserved until functional, security and deployment validation. Calendar year is not part of the software version.
 
-## **`LIVE LINKS`**
+
+---
+
+#### **`LIVE LINKS`**
 
 - **Website -->** https://kuzai.org/
 - **Public application demo -->** https://kuzai.org/demo/
@@ -69,7 +42,13 @@ tests remain subject to separate qualification.
 - **Mini-Kuzai YouTube repository -->** https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE
 - **KUZ-DIN repository -->** https://github.com/Kusanagi8200/KUZ-DIN
 
-## **`KUZAI PROJECT`**
+
+---
+
+#### **`KUZAI PROJECT`**
+
+
+---
 
 #### **`KUZAI IS A LOCAL AI PROJECT DESIGNED TO RUN INDEPENDENTLY ON A LINUX INFRASTRUCTURE`**
 
@@ -77,7 +56,13 @@ The goal is to build an independent, open and locally controlled AI environment 
 
 KUZAI is designed to reduce dependence on proprietary cloud platforms, keep data and processing local whenever possible, preserve privacy, and maintain full technical control over the AI stack from the Linux system to the user interface.
 
-## **`KUZAI AI`**
+
+---
+
+#### **`KUZAI AI`**
+
+
+---
 
 #### **`KUZAI AI IS THE LOCAL APPLICATION DEVELOPED FOR THE PROJECT`**
 
@@ -93,11 +78,17 @@ Current application integrations include -->
 - **GIT-RAG** repository browsing, retrieval and controlled Git workflows
 - local runtime and service-status information.
 
-## **`PUBLIC APPLICATION DEMO`**
+
+---
+
+#### **`PUBLIC APPLICATION DEMO`**
 
 A public frontend demonstration of the KUZAI interface is available at -->
 
-### **`https://kuzai.org/demo/`**
+
+---
+
+#### **`HTTPS://KUZAI.ORG/DEMO/`**
 
 The demo is deliberately separated from the private local AI runtime.
 
@@ -130,7 +121,10 @@ The public demo must remain frontend-only. Backend inference, file upload, local
 
 See [DEMO.md](DEMO.md) for the demo architecture, safety model and development rules.
 
-## **`KUZAI AI FEATURES`**
+
+---
+
+#### **`KUZAI AI FEATURES`**
 
 - **LOCAL AI CHAT WITH LOCAL LLM INFERENCE**
 - **EXTENSA / QWEN4 MODEL SERVER INTEGRATION**
@@ -146,9 +140,18 @@ See [DEMO.md](DEMO.md) for the demo architecture, safety model and development r
 - **PRIVATE LOCAL PROCESSING OF USER DATA AND FILES**
 - **PUBLIC FRONTEND-ONLY APPLICATION DEMO**
 
+
+---
+
 #### **`THE PRIVATE APPLICATION AND THE PUBLIC DEMONSTRATION ARE SEPARATE DEPLOYMENT SURFACES.`**
 
-## **`THIS REPOSITORY`**
+
+---
+
+#### **`THIS REPOSITORY`**
+
+
+---
 
 #### **`THIS REPOSITORY CONTAINS THE SOURCE CODE OF THE KUZAI.ORG WEBSITE AND PUBLIC KUZAI APPLICATION DEMO`**
 
@@ -165,7 +168,10 @@ The private/local KUZAI AI application is maintained separately in -->
 **https://github.com/Kusanagi8200/KUZAI-CHAT**
 
 
-## **`KUZCOIN / TEST TOKEN PROJECT`**
+
+---
+
+#### **`KUZCOIN / TEST TOKEN PROJECT`**
 
 The KUZCOIN page documents an open-source ERC-20 test-token laboratory on **Base Sepolia**. The primary navigation includes a dedicated **KUZCOIN / KUZAI COIN** entry immediately after **KUZAI / APP DEMO**, with the same destination available in the overlay menu.
 
@@ -180,7 +186,10 @@ The documented project specification includes -->
 
 This site page is **informational only**. No wallet secrets, transaction signing, token claim forms or distribution backend are exposed. Its public status must be updated only against newly verified KUZCOIN evidence.
 
-## **`MINI-KUZAI CURRENT PUBLIC STATE`**
+
+---
+
+#### **`MINI-KUZAI CURRENT PUBLIC STATE`**
 
 The repository Mini-Kuzai page reflects V86 controlled scientific FINAL and historical cross-channel closure (2026-12-20). Last verified production deployment: [V86 START page GOGIT](reports/assistant-results/history/MAJ-KUZAI-ORG-V86-DEPLOY-001.json). The updated FINAL page requires separate synchronized deployment and HTTP validation.
 
@@ -232,7 +241,10 @@ Companion repositories -->
 - Mini-Kuzai YouTube --> https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE
 - KUZ-DIN --> https://github.com/Kusanagi8200/KUZ-DIN
 
-## **`MINI-KUZAI YOUTUBE OAUTH SUPPORT`**
+
+---
+
+#### **`MINI-KUZAI YOUTUBE OAUTH SUPPORT`**
 
 KUZAI.ORG provides the public application information required by the Mini-Kuzai YouTube OAuth configuration.
 
@@ -247,7 +259,10 @@ Current public support surface -->
 
 The privacy page documents the operator-controlled use of Google OAuth 2.0 and YouTube Data API v3 for channel verification and controlled video publication.
 
-## **`GOGIT AND EXECUTION TARGETS`**
+
+---
+
+#### **`GOGIT AND EXECUTION TARGETS`**
 
 This repository includes the same sanitized GOGIT result-publication mechanism used by the Mini-Kuzai tooling.
 
@@ -261,7 +276,10 @@ Project command documentation must always identify the target machine before the
 
 The ChatGPT operator command `MAJ-THEKUZNETWORK` audits all nine canonical network repositories. See [MAJ-THEKUZNETWORK.md](MAJ-THEKUZNETWORK.md).
 
-## **`DEPLOYMENT`**
+
+---
+
+#### **`DEPLOYMENT`**
 
 Production deployment documentation is available in [DEPLOY.md](DEPLOY.md).
 
@@ -272,5 +290,8 @@ The production server treats GitHub as the source of truth. Normal deployment is
 #### **`RELATED LOCAL AI PROJECTS`**
 
 [KUZAI-AGENTS](https://github.com/Kusanagi8200/KUZAI-AGENTS) - local orchestration; [KUZAI-MONITOR](https://github.com/Kusanagi8200/KUZAI-MONITOR) - telemetry; [KUZAI-TRAIN](https://github.com/Kusanagi8200/KUZAI-TRAIN) - independent training feasibility research (STEP 02A PASS). These are repository references, not claims of new deployed site modules.
+
+
+---
 
 ##### **`THE KUZ NETWORK - KUSANAGI8200 - @2026`**
