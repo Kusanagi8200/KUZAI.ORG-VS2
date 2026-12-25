@@ -196,9 +196,6 @@ $visitCountDisplay = $visitCount !== null
                                 THE STACK IS OPEN, AUDITABLE, REPRODUCIBLE, AND BUILT FROM REPLACEABLE COMPONENTS
                             </p>
 
-                            <p class="hero__evolution-line">
-                                DEVELOPED BY KUSANAGI8200 WITHIN THE KUZ NETWORK / OFFICIAL WEBSITE: HTTPS://KUZAI.ORG
-                            </p>
                         </section>
 
                         <nav class="home-nav" aria-label="Primary navigation">

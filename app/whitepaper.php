@@ -311,7 +311,7 @@ ARCHITECTURE,
             'paragraphs' => [
                 "Git-RAG is an optional local retrieval and repository workspace module designed to connect the assistant to source repositories cloned on controlled infrastructure.",
                 "The service exposes repository selection, active branch information, readiness status, file inventory, file sizes, text or binary classification, file reading, controlled editing, and timestamped backups before modification.",
-                "Repository content is indexed locally for retrieval and context injection. The historical llama.cpp embedding integration remains subject to separate compatibility qualification after the Extensa migration.",
+                "Repository content is indexed locally for retrieval and context injection. The local embedding integration remains subject to separate compatibility qualification.",
                 "Validated Git operations include status, diff, commit, push, fast-forward-only pull, and explicit reindexing. Write operations remain deliberate and separate from ordinary chat requests.",
                 "Git-RAG runs as an independent local microservice. The main KUZAI AI application remains operational when the repository service is disabled or unavailable.",
             ],
