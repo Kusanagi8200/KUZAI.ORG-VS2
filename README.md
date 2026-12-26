@@ -18,6 +18,15 @@
 
 ---
 
+#### **`TABLE OF CONTENTS`**
+
+Select a section to expand or collapse its contents. All sections are closed by default.
+
+<details>
+<summary><strong><code>RELEASE VERSION</code></strong></summary>
+
+---
+
 #### **`RELEASE VERSION`**
 
 - **Current pre-release -->** `1.0.0-beta.1`
@@ -25,6 +34,11 @@
 - **Public application demo -->** `1.0.0-beta.1 · DEMO` (shares the site release, but remains frontend-only)
 - **Version policy -->** KUZAI.ORG and KUZAI-CHAT each track independent release sequences. The `1.0.0` stable version is reserved until functional, security and deployment validation. Calendar year is not part of the software version.
 
+
+</details>
+
+<details>
+<summary><strong><code>LIVE LINKS</code></strong></summary>
 
 ---
 
@@ -43,6 +57,11 @@
 - **KUZ-DIN repository -->** https://github.com/Kusanagi8200/KUZ-DIN
 
 
+</details>
+
+<details>
+<summary><strong><code>KUZAI PROJECT</code></strong></summary>
+
 ---
 
 #### **`KUZAI PROJECT`**
@@ -56,6 +75,11 @@ The goal is to build an independent, open and locally controlled AI environment 
 
 KUZAI is designed to reduce dependence on proprietary cloud platforms, keep data and processing local whenever possible, preserve privacy, and maintain full technical control over the AI stack from the Linux system to the user interface.
 
+
+</details>
+
+<details>
+<summary><strong><code>KUZAI AI</code></strong></summary>
 
 ---
 
@@ -78,6 +102,11 @@ Current application integrations include -->
 - **GIT-RAG** repository browsing, retrieval and controlled Git workflows
 - local runtime and service-status information.
 
+
+</details>
+
+<details>
+<summary><strong><code>PUBLIC APPLICATION DEMO</code></strong></summary>
 
 ---
 
@@ -122,6 +151,11 @@ The public demo must remain frontend-only. Backend inference, file upload, local
 See [DEMO.md](DEMO.md) for the demo architecture, safety model and development rules.
 
 
+</details>
+
+<details>
+<summary><strong><code>KUZAI AI FEATURES</code></strong></summary>
+
 ---
 
 #### **`KUZAI AI FEATURES`**
@@ -146,6 +180,11 @@ See [DEMO.md](DEMO.md) for the demo architecture, safety model and development r
 #### **`THE PRIVATE APPLICATION AND THE PUBLIC DEMONSTRATION ARE SEPARATE DEPLOYMENT SURFACES.`**
 
 
+</details>
+
+<details>
+<summary><strong><code>THIS REPOSITORY</code></strong></summary>
+
 ---
 
 #### **`THIS REPOSITORY`**
@@ -169,6 +208,11 @@ The private/local KUZAI AI application is maintained separately in -->
 
 
 
+</details>
+
+<details>
+<summary><strong><code>KUZCOIN / TEST TOKEN PROJECT</code></strong></summary>
+
 ---
 
 #### **`KUZCOIN / TEST TOKEN PROJECT`**
@@ -186,6 +230,11 @@ The documented project specification includes -->
 
 This site page is **informational only**. No wallet secrets, transaction signing, token claim forms or distribution backend are exposed. Its public status must be updated only against newly verified KUZCOIN evidence.
 
+
+</details>
+
+<details>
+<summary><strong><code>MINI-KUZAI CURRENT PUBLIC STATE</code></strong></summary>
 
 ---
 
@@ -242,6 +291,11 @@ Companion repositories -->
 - KUZ-DIN --> https://github.com/Kusanagi8200/KUZ-DIN
 
 
+</details>
+
+<details>
+<summary><strong><code>MINI-KUZAI YOUTUBE OAUTH SUPPORT</code></strong></summary>
+
 ---
 
 #### **`MINI-KUZAI YOUTUBE OAUTH SUPPORT`**
@@ -260,6 +314,11 @@ Current public support surface -->
 The privacy page documents the operator-controlled use of Google OAuth 2.0 and YouTube Data API v3 for channel verification and controlled video publication.
 
 
+</details>
+
+<details>
+<summary><strong><code>GOGIT AND EXECUTION TARGETS</code></strong></summary>
+
 ---
 
 #### **`GOGIT AND EXECUTION TARGETS`**
@@ -277,6 +336,11 @@ Project command documentation must always identify the target machine before the
 The ChatGPT operator command `MAJ-THEKUZNETWORK` audits all nine canonical network repositories. See [MAJ-THEKUZNETWORK.md](MAJ-THEKUZNETWORK.md).
 
 
+</details>
+
+<details>
+<summary><strong><code>DEPLOYMENT</code></strong></summary>
+
 ---
 
 #### **`DEPLOYMENT`**
@@ -285,12 +349,19 @@ Production deployment documentation is available in [DEPLOY.md](DEPLOY.md).
 
 The production server treats GitHub as the source of truth. Normal deployment is performed by synchronizing the server with the validated `main` branch using a fast-forward-only pull.
 
+</details>
+
+<details>
+<summary><strong><code>RELATED LOCAL AI PROJECTS</code></strong></summary>
+
 ---
 
 #### **`RELATED LOCAL AI PROJECTS`**
 
 [KUZAI-AGENTS](https://github.com/Kusanagi8200/KUZAI-AGENTS) - local orchestration; [KUZAI-MONITOR](https://github.com/Kusanagi8200/KUZAI-MONITOR) - telemetry; [KUZAI-TRAIN](https://github.com/Kusanagi8200/KUZAI-TRAIN) - independent training feasibility research (STEP 02A PASS). These are repository references, not claims of new deployed site modules.
 
+
+</details>
 
 ---
 
