@@ -214,3 +214,7 @@ including the centered generation meter and responsive layout.
 The meter remains at 0 tok/s in DEMO / IDLE mode.
 No live metrics, inference requests or private API calls
 are performed.
+
+---
+
+##### **`THE KUZ NETWORK - KUSANAGI8200 - @2026`**

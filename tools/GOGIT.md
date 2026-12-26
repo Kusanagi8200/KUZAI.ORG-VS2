@@ -57,4 +57,4 @@ If GOGIT fails before publishing evidence, return the real local error for diagn
 
 ---
 
-**`THE KUZ NETWORK - KUSANAGI8200 - @2026`**
+##### **`THE KUZ NETWORK - KUSANAGI8200 - @2026`**
