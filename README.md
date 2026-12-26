@@ -13,7 +13,11 @@
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/KUZAI-LLM3.png">
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/KUZAI-LLM3.png">
  <img alt="KUZAI AI project illustration" src="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/KUZAI-LLM3.png">
-</picture> 
+</picture>
+
+<p align="center">
+  <img src="KUZAI-AI-SITE%20.png" alt="KUZAI.ORG - public website interface" width="100%">
+</p> 
 
 
 ---
