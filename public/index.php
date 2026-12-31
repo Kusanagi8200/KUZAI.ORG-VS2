@@ -792,7 +792,7 @@ $visitCountDisplay = $visitCount !== null
 
         <footer class="site-footer site-footer--dynamic" aria-label="KUZ Network footer">
         <div class="site-footer__inner">
-            <p class="site-footer__text">THE KUZ NETWORK - @2026 / BUILD LOCAL / KEEP CONTROL / OWN THE STACK / VIEWS <?= h($visitCountDisplay) ?></p>
+            <p class="site-footer__text">THE KUZ NETWORK - @2027 / BUILD LOCAL / KEEP CONTROL / OWN THE STACK / VIEWS <?= h($visitCountDisplay) ?></p>
         </div>
     </footer>
     </div>
