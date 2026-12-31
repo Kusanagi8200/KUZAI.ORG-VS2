@@ -1,24 +1,24 @@
 {
-  "generated_at_utc": "2026-12-31T06:49:47.723068+00:00",
+  "generated_at_utc": "2026-12-31T06:55:15.601498+00:00",
   "results": {
-    "APPLIED": "1",
     "BACKUP_INTEGRITY": "PASS",
+    "CHAT_VERIFIED": "PASS",
     "EXIT_CODE": "0",
-    "FOOTER_2027": "PASS",
-    "HTTP_BEFORE": "PASS",
-    "METRICS_JSON": "PASS",
-    "MONITOR_VERIFIED": "PASS",
+    "LIVE_ROOTS": "1",
     "NEXT_ACTION": "REVIEW",
     "PHP_DIFF": "PASS",
+    "REPO_SYNC": "PASS",
+    "ROOT_1_PAGES": "4",
+    "ROUTES": "2",
+    "SEPARATE_COPY": "0",
     "SERVICE_RESTARTED": "0",
-    "SOURCE_INTEGRITY": "PASS",
-    "STEP_ID": "KUZNETWORK-2027-04A-20261231T064943Z",
+    "SOURCE_HTTP": "1",
+    "STEP_ID": "KUZNETWORK-2027-04B-20261231T065510Z",
     "STEP_STATUS": "PASS",
     "TRAINING_STARTED": "0",
-    "V87_STARTED": "0",
-    "WORKTREE": "CLEAN"
+    "V87_STARTED": "0"
   },
   "schema_version": 1,
-  "source_commit": "21c2b0f0f4533d88fe064d0533acbfc0671a3bfe",
-  "step_id": "KUZNETWORK-2027-04A-20261231T064943Z"
+  "source_commit": "fd69d10590369f7743c37a9c5a2a219ad0fd1602",
+  "step_id": "KUZNETWORK-2027-04B-20261231T065510Z"
 }
