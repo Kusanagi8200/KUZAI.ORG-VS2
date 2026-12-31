@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-12-31T06:41:51.500567+00:00",
+  "results": {
+    "APPLIED": "1",
+    "BACKUP_INTEGRITY": "PASS",
+    "CANDIDATE": "PASS",
+    "FAILED_STAGE": "HTTP",
+    "NEXT_ACTION": "REVIEW",
+    "SERVICE_RESTARTED": "0",
+    "SSH_EXIT": "1",
+    "STEP_ID": "KUZNETWORK-2027-03-20261231T064146Z",
+    "STEP_STATUS": "FAIL",
+    "TRAINING_STARTED": "0",
+    "V87_STARTED": "0",
+    "VPS_BEFORE": "8cb7491d16651b544351787e8909f326f713ada4",
+    "VPS_TARGET": "PASS"
+  },
+  "schema_version": 1,
+  "source_commit": "1714636d7cde608be0c0c012b854747cdefd7f35",
+  "step_id": "KUZNETWORK-2027-03-20261231T064146Z"
+}
